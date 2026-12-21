@@ -47,6 +47,12 @@
   .reload{border:1px solid var(--border);background:var(--card);color:var(--accent);
     border-radius:999px;padding:6px 14px;cursor:pointer;font-size:.9rem}
   .empty{color:var(--muted);text-align:center;padding:28px 0}
+  .tabs{display:flex;gap:8px;margin:0 0 14px}
+  .tabs button{flex:1;border:1px solid var(--border);background:var(--card);color:var(--text);
+    border-radius:12px;padding:11px;font-size:1rem;font-weight:700;cursor:pointer}
+  .tabs button.active{background:var(--accent);border-color:var(--accent);color:#fff}
+  .day{font-weight:800;margin:18px 0 8px}
+  .tag.高{background:var(--bull)} .tag.中{background:var(--warn)}
 </style>
 </head>
 <body>
@@ -55,6 +61,11 @@
   <h1>快訊雷達</h1>
   <p class="sub">金十 × 鉅亨網 × 新浪財經交叉比對，只留重要消息，先給結論。每 15 分鐘自動更新，打開頁面每 5 分鐘自動重讀最新資料。</p>
 
+  <nav class="tabs" aria-label="分頁">
+    <button type="button" id="tabNews" class="active">快訊雷達</button>
+    <button type="button" id="tabEvents">未來事件</button>
+  </nav>
+  <div id="newsView">
   <section class="card" aria-label="結論">
     <p class="mood" id="mood">讀取中…</p>
     <div class="counts" id="counts"></div>
@@ -79,11 +90,19 @@
   <p class="meta">紅＝利多、綠＝利空（台股慣例）</p>
 
   <main id="list"><p class="empty">讀取快訊中…</p></main>
+  </div>
+  <div id="eventsView" hidden>
+    <section class="card" aria-label="事件結論">
+      <p class="mood" id="evMood">讀取中…</p>
+      <p class="meta" id="evMeta"></p>
+    </section>
+    <main id="evList"><p class="empty">讀取事件中…</p></main>
+  </div>
 
   <p class="disclaimer">
     資料來源：金十、鉅亨網、新浪財經免費公開層（金十 PLUS 付費內容看不到，可能漏掉 PLUS 獨家快訊）。
     利多／利空為關鍵字規則式標記，單一來源標「待佐證」，同主題多家報導會合併並註明佐證家數。
-    本頁為消息整理與解讀，非投資建議，不構成買賣指令。
+    事件日期來自官方排程與主辦單位公布，以官方公布為準，未確認者標待公布。本頁為消息整理與解讀，非投資建議，不構成買賣指令。
   </p>
 </div>
 
@@ -172,8 +191,52 @@ document.getElementById("sourceFilters").addEventListener("click", e => {
 });
 document.getElementById("reload").addEventListener("click", load);
 
+let evData = null;
+function renderEvents(){
+  const list = document.getElementById("evList");
+  if(!evData){ list.innerHTML = '<p class="empty">事件資料讀取失敗，稍後自動重試。</p>'; return; }
+  const top = evData.top_event;
+  document.getElementById("evMood").textContent = top
+    ? "本週最重要：" + (top.datetime ? top.datetime.slice(5) + " " : "") + top.name
+    : "近期無重大事件";
+  document.getElementById("evMeta").textContent =
+    "未來 7 天高影響事件 " + (evData.next_7d_high ?? 0) + " 個 ・ 最後更新 " +
+    (evData.generated_at || "—") + "（台北時間）";
+  let html = "", lastDay = "";
+  for(const e of evData.events || []){
+    const day = e.date || "待公布";
+    if(day !== lastDay){ html += '<p class="day">' + esc(day) + "</p>"; lastDay = day; }
+    html += '<article class="item"><div class="top"><span>' +
+      esc(e.datetime ? e.datetime.slice(11) : "待公布") + '</span>' +
+      '<span class="tag ' + esc(e.level) + '">影響' + esc(e.level) + "</span>" +
+      "<span>" + esc(e.category) + "</span></div>" +
+      '<p class="title">' + esc(e.name) + "</p>" +
+      '<p class="impact">' + esc(e.impact) + "</p>" +
+      '<p class="src">來源：' + esc(e.source) + "</p></article>";
+  }
+  list.innerHTML = html || '<p class="empty">目前沒有排程事件。</p>';
+}
+async function loadEvents(){
+  try{
+    const res = await fetch("events.json?t=" + Date.now(), { cache: "no-store" });
+    if(res.ok) evData = await res.json();
+  }catch(e){}
+  renderEvents();
+}
+function showTab(events){
+  document.getElementById("newsView").hidden = events;
+  document.getElementById("eventsView").hidden = !events;
+  document.getElementById("tabNews").classList.toggle("active", !events);
+  document.getElementById("tabEvents").classList.toggle("active", events);
+  if(events && !evData) loadEvents();
+}
+document.getElementById("tabNews").addEventListener("click", () => showTab(false));
+document.getElementById("tabEvents").addEventListener("click", () => showTab(true));
+
 load();
+loadEvents();
 setInterval(load, 5 * 60 * 1000);
+setInterval(loadEvents, 5 * 60 * 1000);
 </script>
 </body>
 </html>

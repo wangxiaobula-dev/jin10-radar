@@ -278,6 +278,68 @@ def dedupe(items):
     return merged
 
 
+# ---------- 未來事件 ----------
+# 內建已知官方排程（2026-12-21 查證），以官方公布為準。
+# 美國數據 08:30 ET：冬令台北 21:30、夏令 20:30；FOMC 14:00 ET：台北隔日 03:00/02:00。
+def _et830(d):
+    # US DST 2027: Mar 14 - Nov 7
+    dst = "2027-03-14" <= d < "2027-11-07"
+    return f"{d} {'20:30' if dst else '21:30'}"
+
+def _fomc(d):
+    dst = "2027-03-14" <= d < "2027-11-07"
+    nxt = (datetime.strptime(d, "%Y-%m-%d") + timedelta(days=1)).strftime("%Y-%m-%d")
+    return f"{nxt} {'02:00' if dst else '03:00'}"
+
+EVENTS = []
+for _d in ["2027-01-08","2027-02-05","2027-03-05","2027-04-02","2027-05-07","2027-06-04","2027-07-02","2027-08-06","2027-09-03","2027-10-08","2027-11-05","2027-12-03"]:
+    EVENTS.append((_et830(_d), "美國非農就業報告", "美國數據", "高", "就業強弱牽動降息預期，美股與 SOX 波動放大，台股隔日跟著反應。", "美國勞工統計局 BLS 官方排程"))
+for _d in ["2027-01-13","2027-02-11","2027-03-10","2027-04-13","2027-05-12","2027-06-10","2027-07-14","2027-08-11","2027-09-14","2027-10-14","2027-11-10","2027-12-10"]:
+    EVENTS.append((_et830(_d), "美國 CPI 消費者物價指數", "美國數據", "高", "通膨超預期壓抑降息想像，美債殖利率與 SOX 首當其衝。", "美國勞工統計局 BLS 官方排程"))
+for _d in ["2026-12-23","2027-01-28","2027-02-25","2027-03-31","2027-04-29","2027-05-27","2027-06-25","2027-07-29","2027-08-25","2027-09-30","2027-10-28","2027-11-24","2027-12-22"]:
+    EVENTS.append((_et830(_d), "美國 PCE 物價指數", "美國數據", "高", "聯準會最看重的通膨指標，直接影響利率路徑與美股估值。", "美國經濟分析局 BEA 官方排程"))
+for _d, _sep in [("2027-01-27",0),("2027-03-17",1),("2027-04-28",0),("2027-06-09",1),("2027-07-28",0),("2027-09-15",1),("2027-11-17",1)]:
+    EVENTS.append((_fomc(_d), "FOMC 利率決議" + ("＋點陣圖" if _sep else ""), "FOMC", "高", "利率決議與主席記者會，全球資金方向定調，台股隔日開盤反應。", "聯準會官方排程（暫定，以官方為準）"))
+EVENTS.append(("2027-10-27 02:00", "FOMC 政策策略會議（無利率決議）", "FOMC", "中", "討論政策框架不投票，留意會後訊息對利率預期的影響。", "聯準會官方排程（暫定，以官方為準）"))
+for _d in ["2027-03-18","2027-06-17","2027-09-23","2027-12-16"]:
+    EVENTS.append((f"{_d} 16:30", "台灣央行理監事會議", "台灣央行", "高", "政策利率與房市信用管制，影響台股金融、營建與資金面。", "中央銀行 2026-12-17 公告預定日期"))
+EVENTS += [
+    ("2027-01-06 09:00", "CES 2027（1/6–1/9，拉斯維加斯）", "展覽", "中", "AI 與消費電子新品發表，台股供應鏈題材資金進場時間表。", "主辦單位公布日期"),
+    ("2027-03-15 09:00", "NVIDIA GTC 2027（3/15–3/18，聖荷西）", "展覽", "高", "輝達 AI 平台路線圖，SOX 與台股 AI 供應鏈最重要題材窗口。", "主辦單位公布日期"),
+    ("2027-06-01 09:00", "COMPUTEX 2027（6/1–6/4，台北）", "展覽", "高", "全球 AI 硬體大展在台北，台股電子族群題材最集中。", "主辦單位公布日期"),
+    ("2027-01-08 13:30", "台積電 12 月營收公布", "法說財報", "中", "月營收驗證 AI 需求，影響台股電子與 SOX 情緒。", "台積電財務行事曆"),
+    (None, "台積電 Q4 法說會（日期待公布，預估 1 月下旬）", "法說財報", "高", "財測與資本支出定調 AI 供應鏈，台股權值與 SOX 同步反應。", "公司尚未公告，待公布"),
+]
+
+def write_events(now):
+    horizon = now + timedelta(days=180)
+    out = []
+    for dt_s, name, cat, level, impact, source in EVENTS:
+        if dt_s is None:
+            out.append({"datetime": None, "date": None, "name": name, "category": cat,
+                        "level": level, "impact": impact, "source": source, "status": "待公布"})
+            continue
+        dt = datetime.strptime(dt_s, "%Y-%m-%d %H:%M").replace(tzinfo=TAIPEI)
+        if dt < now - timedelta(hours=12) or dt > horizon:
+            continue
+        out.append({"datetime": dt_s, "date": dt_s[:10], "name": name, "category": cat,
+                    "level": level, "impact": impact, "source": source, "status": "已排程"})
+    out.sort(key=lambda e: e["datetime"] or "9999")
+    week = [e for e in out if e["datetime"] and
+            now <= datetime.strptime(e["datetime"], "%Y-%m-%d %H:%M").replace(tzinfo=TAIPEI) <= now + timedelta(days=7)]
+    high_week = [e for e in week if e["level"] == "高"]
+    payload = {
+        "generated_at": now.strftime("%Y-%m-%d %H:%M"),
+        "timezone": "Asia/Taipei",
+        "next_7d_high": len(high_week),
+        "top_event": (high_week or week or out[:1] or [None])[0],
+        "events": out,
+        "note": "事件日期來自官方排程與主辦單位公布，以官方公布為準；未確認者標待公布。非投資建議。",
+    }
+    (OUT.parent / "events.json").write_text(
+        json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+    print(f"wrote events.json events={len(out)} next7d_high={len(high_week)}")
+
 def main():
     now = datetime.now(TAIPEI)
     cutoff = now - timedelta(hours=12)
@@ -335,6 +397,10 @@ def main():
     }
     OUT.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"wrote {OUT} items={len(items_out)} counts={counts}")
+    try:
+        write_events(now)
+    except Exception as exc:
+        print(f"events FAILED {type(exc).__name__}: {exc}", file=sys.stderr)
     return 0
 
 
