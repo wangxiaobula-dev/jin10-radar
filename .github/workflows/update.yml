@@ -32,6 +32,6 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data.json
+          git add data.json events.json
           git commit -m "Update flash news data $(TZ=Asia/Taipei date '+%Y-%m-%d %H:%M') Taipei"
           git push
