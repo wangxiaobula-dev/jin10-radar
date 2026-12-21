@@ -56,12 +56,42 @@ def http_get_json(url, headers=None, timeout=20):
     return json.loads(raw)
 
 
+_converter = None
+
+
+def to_traditional(s):
+    """Simplified -> Traditional (Taiwan) via OpenCC; install on first use."""
+    global _converter
+    if _converter is False:
+        return s
+    if _converter is None:
+        try:
+            from opencc import OpenCC
+        except ImportError:
+            import subprocess
+            subprocess.run(
+                [sys.executable, "-m", "pip", "install", "-q",
+                 "--break-system-packages", "opencc-python-reimplemented"],
+                check=False, timeout=180, capture_output=True)
+            try:
+                from opencc import OpenCC
+            except ImportError:
+                _converter = False
+                return s
+        _converter = OpenCC("s2twp")
+    return _converter.convert(s)
+
+
 def clean_text(s):
     if not s:
         return ""
     s = re.sub(r"<[^>]+>", " ", str(s))
     s = unescape(s)
     s = re.sub(r"\s+", " ", s).strip()
+    try:
+        s = to_traditional(s)
+    except Exception:
+        pass
     return s
 
 
