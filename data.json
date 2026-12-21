@@ -1,0 +1,378 @@
+{
+  "generated_at": "2026-12-21 11:44",
+  "timezone": "Asia/Taipei",
+  "window_hours": 12,
+  "mood": "消息面偏利多",
+  "counts": {
+    "利多": 8,
+    "利空": 2,
+    "中性": 21
+  },
+  "sources": [
+    {
+      "name": "金十",
+      "ok": true,
+      "fetched": 19,
+      "kept": 7,
+      "error": null
+    },
+    {
+      "name": "鉅亨網",
+      "ok": true,
+      "fetched": 40,
+      "kept": 29,
+      "error": null
+    },
+    {
+      "name": "華爾街見聞",
+      "ok": false,
+      "fetched": 0,
+      "kept": 0,
+      "error": "RemoteDisconnected: Remote end closed connection without response"
+    }
+  ],
+  "items": [
+    {
+      "time": "2026-12-21 11:42",
+      "title": "野村投信最新台股看法--【台股操盤人筆記】 輝達「只租不賣」，議價能力成獲利分化關鍵",
+      "sentiment": "中性",
+      "important": true,
+      "sources": [
+        "鉅亨網"
+      ],
+      "corroboration": 1,
+      "impact": "規則式標記：對半導體／SOX 與台股電子影響中性，留意後續佐證。"
+    },
+    {
+      "time": "2026-12-21 11:42",
+      "title": "据News Nation：特朗普与以色列新任总理加迪·埃森科特的会晤定于周二下午5时（北京时间次日凌晨6点）举行。",
+      "sentiment": "中性",
+      "important": false,
+      "sources": [
+        "金十"
+      ],
+      "corroboration": 1,
+      "impact": "規則式標記：對整體市場情緒影響中性，留意後續佐證。"
+    },
+    {
+      "time": "2026-12-21 11:40",
+      "title": "【A股午评：创业板指、深成指均涨超1% 网络安全板块再度爆发】金十数据12月21日讯，A股三大指数盘初集体冲高后小幅回落整理，随后企稳回升，临近午盘涨幅进一步扩大。截至午间收盘，上证指数涨0.35%，深证成指涨1.3%，创业板指涨1.65%。沪深两市半日成交额8998.69亿，全市场超4300只个股上涨。网络安全板块再",
+      "sentiment": "利多",
+      "important": true,
+      "sources": [
+        "金十"
+      ],
+      "corroboration": 1,
+      "impact": "規則式標記：對整體市場情緒偏利多，仍看市場是否認同。"
+    },
+    {
+      "time": "2026-12-21 11:38",
+      "title": "提高時薪也不好找人？小雞上工：4小時內短班更搶手",
+      "sentiment": "中性",
+      "important": true,
+      "sources": [
+        "鉅亨網"
+      ],
+      "corroboration": 1,
+      "impact": "規則式標記：對整體市場情緒影響中性，留意後續佐證。"
+    },
+    {
+      "time": "2026-12-21 11:37",
+      "title": "〈環球晶股臨會〉徐秀蘭：明年各尺寸產能均售罄、報價全面上漲 營運展望超預期",
+      "sentiment": "利多",
+      "important": true,
+      "sources": [
+        "鉅亨網"
+      ],
+      "corroboration": 1,
+      "impact": "規則式標記：對整體市場情緒偏利多，仍看市場是否認同。"
+    },
+    {
+      "time": "2026-12-21 11:34",
+      "title": "〈焦點股〉00411A、00988A盤中唯二漲逾5% 稱霸主動式ETF",
+      "sentiment": "利多",
+      "important": true,
+      "sources": [
+        "鉅亨網"
+      ],
+      "corroboration": 1,
+      "impact": "規則式標記：對整體市場情緒偏利多，仍看市場是否認同。"
+    },
+    {
+      "time": "2026-12-21 11:33",
+      "title": "美債6年來恐第5次跑輸現金 華爾街卻喊該進場了、明年報酬率上看兩位數",
+      "sentiment": "中性",
+      "important": true,
+      "sources": [
+        "鉅亨網"
+      ],
+      "corroboration": 1,
+      "impact": "規則式標記：對美股估值與利率預期影響中性，留意後續佐證。"
+    },
+    {
+      "time": "2026-12-21 11:30",
+      "title": "早盘收盘，国内期货主力合约涨跌不一，红枣涨超4%，玻璃涨近3%，纯碱涨超2%，多晶硅、豆粕涨近2%，焦煤、尿素、国际铜涨超1%。跌幅方面，合成橡胶、短纤、20号胶跌超2%，丙烯、PTA跌近2%，瓶片、碳酸锂、橡胶跌超1%。",
+      "sentiment": "中性",
+      "important": true,
+      "sources": [
+        "金十"
+      ],
+      "corroboration": 1,
+      "impact": "規則式標記：對整體市場情緒影響中性，留意後續佐證。"
+    },
+    {
+      "time": "2026-12-21 11:28",
+      "title": "【CNH同业拆息利率多数上行】金十数据12月21日讯，离岸人民币香港银行同业拆息(CNH HIBOR)周一显示：主要期限利率多数上行；其中隔夜HIBOR涨10个基点至1.51091%，创7月2日以来新高。 一周期的HIBOR涨7个基点至1.50727%；两周期HIBOR升8个基点至1.61727%，创6月29日以来高点",
+      "sentiment": "中性",
+      "important": false,
+      "sources": [
+        "金十"
+      ],
+      "corroboration": 1,
+      "impact": "規則式標記：對整體市場情緒影響中性，留意後續佐證。"
+    },
+    {
+      "time": "2026-12-21 11:28",
+      "title": "宏羚擴大AI資安版圖再投資雲智維科技",
+      "sentiment": "中性",
+      "important": true,
+      "sources": [
+        "鉅亨網"
+      ],
+      "corroboration": 1,
+      "impact": "規則式標記：對整體市場情緒影響中性，留意後續佐證。"
+    },
+    {
+      "time": "2026-12-21 11:27",
+      "title": "【LPR年内未调整 专家：未来广义降成本或通过结构性货币政策工具与贷款定价机制改革共同推进】金十数据12月21日讯，12月21日，最新一期贷款市场报价利率（LPR）出炉。其中，1年期LPR为3.00%，5年期以上LPR为3.50%，均与上月持平。自2025年5月两个期限LPR均下调10个基点以来，LPR已连续19个月未",
+      "sentiment": "中性",
+      "important": false,
+      "sources": [
+        "金十"
+      ],
+      "corroboration": 1,
+      "impact": "規則式標記：對中國／港股情緒影響中性，留意後續佐證。"
+    },
+    {
+      "time": "2026-12-21 11:25",
+      "title": "中证500股指期货（IC）主力合约向上触及6500点，日内涨3.07%。",
+      "sentiment": "中性",
+      "important": true,
+      "sources": [
+        "金十"
+      ],
+      "corroboration": 1,
+      "impact": "規則式標記：對整體市場情緒影響中性，留意後續佐證。"
+    },
+    {
+      "time": "2026-12-21 11:25",
+      "title": "特朗普再次要求美联储大幅降息，声称如果降息3个百分点，未来十年可带来20万亿美元收益。同时，白宫正准备向特朗普提交一份关于是否解雇美联储理事库克的报告。点击查看",
+      "sentiment": "利多",
+      "important": true,
+      "sources": [
+        "金十"
+      ],
+      "corroboration": 1,
+      "impact": "規則式標記：對整體市場情緒偏利多，仍看市場是否認同。"
+    },
+    {
+      "time": "2026-12-21 11:25",
+      "title": "川普再催Fed降息3個百分點 聲稱10年可為美國賺進20兆美元",
+      "sentiment": "利多",
+      "important": true,
+      "sources": [
+        "鉅亨網"
+      ],
+      "corroboration": 1,
+      "impact": "規則式標記：對美股估值與利率預期偏利多，仍看市場是否認同。"
+    },
+    {
+      "time": "2026-12-21 11:10",
+      "title": "信用市場恐面臨補跌？小摩示警美國衰退風險：股票市場定價46%、垃圾債僅15%有一邊是錯的",
+      "sentiment": "利空",
+      "important": true,
+      "sources": [
+        "鉅亨網"
+      ],
+      "corroboration": 1,
+      "impact": "規則式標記：對整體市場情緒偏利空，仍看市場是否認同。"
+    },
+    {
+      "time": "2026-12-21 11:10",
+      "title": "50克大金鐲 在中國暴跌14.7萬元",
+      "sentiment": "中性",
+      "important": true,
+      "sources": [
+        "鉅亨網"
+      ],
+      "corroboration": 1,
+      "impact": "規則式標記：對整體市場情緒影響中性，留意後續佐證。"
+    },
+    {
+      "time": "2026-12-21 10:52",
+      "title": "〈焦點股〉藥華藥Ropeg PV、ET雙引擎續發威 漲逾半根停板站回1300元關卡",
+      "sentiment": "利多",
+      "important": true,
+      "sources": [
+        "鉅亨網"
+      ],
+      "corroboration": 1,
+      "impact": "規則式標記：對整體市場情緒偏利多，仍看市場是否認同。"
+    },
+    {
+      "time": "2026-12-21 10:51",
+      "title": "精誠攜手國際大廠Palo Alto Networks 拓中小企業資安商機",
+      "sentiment": "中性",
+      "important": true,
+      "sources": [
+        "鉅亨網"
+      ],
+      "corroboration": 1,
+      "impact": "規則式標記：對整體市場情緒影響中性，留意後續佐證。"
+    },
+    {
+      "time": "2026-12-21 10:50",
+      "title": "短期回檔正是布局良機！EverBank總裁：2027年下半年預計重返每盎司5000美元",
+      "sentiment": "中性",
+      "important": true,
+      "sources": [
+        "鉅亨網"
+      ],
+      "corroboration": 1,
+      "impact": "規則式標記：對整體市場情緒影響中性，留意後續佐證。"
+    },
+    {
+      "time": "2026-12-21 10:25",
+      "title": "盤中速報 - 集中市場加權指數上漲1155.99點至39593.37點，漲幅3.01%",
+      "sentiment": "利多",
+      "important": false,
+      "sources": [
+        "鉅亨網"
+      ],
+      "corroboration": 1,
+      "impact": "規則式標記：對台股偏利多，仍看市場是否認同。"
+    },
+    {
+      "time": "2026-12-21 10:22",
+      "title": "〈焦點股〉法說報喜激勵買盤湧入 中磊跳空大漲亮燈漲停1.2萬張排隊掛買",
+      "sentiment": "利多",
+      "important": true,
+      "sources": [
+        "鉅亨網"
+      ],
+      "corroboration": 1,
+      "impact": "規則式標記：對整體市場情緒偏利多，仍看市場是否認同。"
+    },
+    {
+      "time": "2026-12-21 10:10",
+      "title": "安聯投信2027投資展望：重新校準 駕馭變局",
+      "sentiment": "中性",
+      "important": true,
+      "sources": [
+        "鉅亨網"
+      ],
+      "corroboration": 1,
+      "impact": "規則式標記：對整體市場情緒影響中性，留意後續佐證。"
+    },
+    {
+      "time": "2026-12-21 10:10",
+      "title": "OpenAI實驗性AI模型失控遭緊急暫停！代理自主追求目標、訓練「女兒」還籌辦虛擬婚禮",
+      "sentiment": "中性",
+      "important": true,
+      "sources": [
+        "鉅亨網"
+      ],
+      "corroboration": 1,
+      "impact": "規則式標記：對整體市場情緒影響中性，留意後續佐證。"
+    },
+    {
+      "time": "2026-12-21 09:59",
+      "title": "11輪投票無果 聯合國新秘書長還是選不出來",
+      "sentiment": "中性",
+      "important": true,
+      "sources": [
+        "鉅亨網"
+      ],
+      "corroboration": 1,
+      "impact": "規則式標記：對整體市場情緒影響中性，留意後續佐證。"
+    },
+    {
+      "time": "2026-12-21 09:50",
+      "title": "美加大出口管制衝擊AI算力！阿里、騰訊與字節跳動齊砍三星SK海力士記憶體長單",
+      "sentiment": "利空",
+      "important": true,
+      "sources": [
+        "鉅亨網"
+      ],
+      "corroboration": 1,
+      "impact": "規則式標記：對整體市場情緒偏利空，仍看市場是否認同。"
+    },
+    {
+      "time": "2026-12-21 09:45",
+      "title": "〈國泰金經濟調查〉景氣樂觀情緒降溫 逾半民眾估年終獎金領1至3個月",
+      "sentiment": "中性",
+      "important": true,
+      "sources": [
+        "鉅亨網"
+      ],
+      "corroboration": 1,
+      "impact": "規則式標記：對整體市場情緒影響中性，留意後續佐證。"
+    },
+    {
+      "time": "2026-12-21 09:38",
+      "title": "〈台股開盤〉電子及航運族群吸人氣 大盤一度譜600點漲點攻克39K",
+      "sentiment": "中性",
+      "important": true,
+      "sources": [
+        "鉅亨網"
+      ],
+      "corroboration": 1,
+      "impact": "規則式標記：對台股影響中性，留意後續佐證。"
+    },
+    {
+      "time": "2026-12-21 09:29",
+      "title": "能源供應面臨壓力 伊朗全國政府機關將暫停辦公一天",
+      "sentiment": "中性",
+      "important": true,
+      "sources": [
+        "鉅亨網"
+      ],
+      "corroboration": 1,
+      "impact": "規則式標記：對油價與避險情緒影響中性，留意後續佐證。"
+    },
+    {
+      "time": "2026-12-21 08:58",
+      "title": "揭雞塊誕生的秘密 卜蜂進駐 KidZania Taipei 打造「雞肉食品加工廠」",
+      "sentiment": "中性",
+      "important": false,
+      "sources": [
+        "鉅亨網"
+      ],
+      "corroboration": 1,
+      "impact": "規則式標記：對整體市場情緒影響中性，留意後續佐證。"
+    },
+    {
+      "time": "2026-12-21 08:30",
+      "title": "Google、Anthropic背書無用，TeraWulf發債飆近11%！全球央行升息＋AI融資成本飆高，台股大反彈後如何操作？",
+      "sentiment": "中性",
+      "important": false,
+      "sources": [
+        "鉅亨網"
+      ],
+      "corroboration": 1,
+      "impact": "規則式標記：對台股影響中性，留意後續佐證。"
+    },
+    {
+      "time": "2026-12-21 08:21",
+      "title": "【美股雙金叉、台股變天了？】多頭反攻誰先衝？一張表揭露17檔年底AI黑馬！",
+      "sentiment": "中性",
+      "important": false,
+      "sources": [
+        "鉅亨網"
+      ],
+      "corroboration": 1,
+      "impact": "規則式標記：對台股影響中性，留意後續佐證。"
+    }
+  ],
+  "note": "免費公開層快訊（金十 PLUS 付費內容看不到）；規則式利多/利空標記，消息解讀非投資建議。"
+}

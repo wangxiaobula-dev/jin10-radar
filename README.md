@@ -1,0 +1,41 @@
+# 金十快訊雷達（GitHub Pages 版）
+
+金融市場策略雷達・躺平學習出品。三家免費公開快訊（金十、鉅亨網、華爾街見聞）交叉比對，
+只留重要消息，結論先行，規則式利多／利空／中性標記，單一來源標「待佐證」。
+
+- `index.html` — 頁面本體，讀同目錄 `data.json`，每 5 分鐘自動重讀。
+- `fetch.py` — 純 Python 標準函式庫抓取腳本，產出 `data.json`；單一來源失敗不影響其他來源。
+- `.github/workflows/update.yml` — GitHub Actions 每 15 分鐘跑一次 `fetch.py`，`data.json` 有變才 commit。
+- `data.json` — 最新快訊資料（由排程自動更新，勿手改）。
+
+## 上線步驟（一次性，約 5 分鐘）
+
+1. 在 GitHub 新建一個 **public** repository（例如 `jin10-radar`），不要勾選自動建立 README。
+2. 把這個資料夾的全部內容（含 `.github/` 隱藏資料夾）上傳到 repo 根目錄：
+   - 網頁上傳：repo 頁面 → Add file → Upload files，拖入全部檔案後 Commit。
+     注意 `.github/workflows/update.yml` 要保留路徑；網頁拖放若遺失隱藏資料夾，改用 git 指令上傳。
+   - 或用 git：
+     ```bash
+     cd jin10-radar-site
+     git init && git add -A && git commit -m "金十快訊雷達"
+     git branch -M main
+     git remote add origin https://github.com/<你的帳號>/jin10-radar.git
+     git push -u origin main
+     ```
+3. 開啟 Pages：repo → Settings → Pages → Source 選 **Deploy from a branch**，
+   Branch 選 `main`、資料夾選 `/ (root)`，按 Save。
+4. 確認 Actions 權限：repo → Settings → Actions → General →
+   Workflow permissions 選 **Read and write permissions**，按 Save。
+   （workflow 已宣告 `contents: write`，這一步是 repo 層級開關。）
+5. 手動跑第一次：repo → Actions →「Update flash news data」→ Run workflow。
+   跑完後 `data.json` 會被更新 commit。
+6. 等 1–2 分鐘，開啟 `https://<你的帳號>.github.io/jin10-radar/` 就是公開頁面，
+   之後每 15 分鐘自動更新，完全不用點核准。
+
+## 注意事項
+
+- GitHub 排程 cron 可能延遲數分鐘，屬正常現象；repo 60 天無活動時排程會被自動停用，
+  到 Actions 頁面按一下重新啟用即可（每 15 分鐘的自動 commit 本身就算活動）。
+- 資料為免費公開層：金十 PLUS 付費快訊看不到，可能漏掉 PLUS 獨家消息。
+- 利多／利空為關鍵字規則式標記，不是深度解讀；本頁非投資建議。
+- 本機測試：`python3 fetch.py` 後用任何靜態伺服器開啟，例如 `python3 -m http.server`。
