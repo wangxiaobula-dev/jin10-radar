@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """金十快訊雷達 fetch script (stdlib only).
 
-Fetches free public flash-news endpoints from 金十 / 鉅亨網 / 華爾街見聞,
+Fetches free public flash-news endpoints from 金十 / 鉅亨網 / 新浪財經,
 filters important items, applies rule-based 利多/利空/中性 labels,
 dedupes similar titles across sources, writes data.json.
 Each source failure is tolerated; health is recorded in data.json.
@@ -210,25 +210,24 @@ def fetch_cnyes():
     return items
 
 
-def fetch_wallstcn():
-    url = "https://api-one.wallstcn.com/apiv1/content/lives?channel=global-channel&limit=30"
-    payload = http_get_json(url, {"Referer": "https://wallstreetcn.com/"})
-    data = payload.get("data") or {}
-    rows = data.get("items") or data.get("lives") or []
+def fetch_sina():
+    url = ("https://zhibo.sina.com.cn/api/zhibo/feed?page=1&page_size=30"
+           "&zhibo_id=152&tag_id=0&dire=f&dpc=1&pagesize=30")
+    payload = http_get_json(url, {"Referer": "https://finance.sina.com.cn/"})
+    rows = (((payload.get("result") or {}).get("data") or {})
+            .get("feed") or {}).get("list") or []
     items = []
     for row in rows:
         if not isinstance(row, dict):
             continue
-        text = clean_text(row.get("title") or row.get("content_text") or row.get("content") or "")
+        text = clean_text(row.get("rich_text") or "")
         if not text:
             continue
-        score = row.get("score")
-        flagged = bool(row.get("importance")) or (isinstance(score, (int, float)) and score >= 2)
         items.append({
             "title": text[:160],
-            "time": parse_time(row.get("display_time") or row.get("created_at")),
-            "important": flagged,
-            "source": "華爾街見聞",
+            "time": parse_time(row.get("create_time")),
+            "important": bool(row.get("is_focus")) or int(row.get("top_value") or 0) > 0,
+            "source": "新浪財經",
         })
     return items
 
@@ -236,7 +235,7 @@ def fetch_wallstcn():
 FETCHERS = [
     ("金十", fetch_jin10),
     ("鉅亨網", fetch_cnyes),
-    ("華爾街見聞", fetch_wallstcn),
+    ("新浪財經", fetch_sina),
 ]
 
 

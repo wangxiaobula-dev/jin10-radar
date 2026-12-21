@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-21 12:10",
+  "generated_at": "2026-12-21 12:14",
   "timezone": "Asia/Taipei",
   "window_hours": 12,
   "mood": "消息面偏利多",
   "counts": {
-    "利多": 9,
-    "利空": 3,
-    "中性": 19
+    "利多": 10,
+    "利空": 5,
+    "中性": 22
   },
   "sources": [
     {
       "name": "金十",
       "ok": true,
       "fetched": 16,
-      "kept": 7,
+      "kept": 8,
       "error": null
     },
     {
@@ -24,14 +24,58 @@
       "error": null
     },
     {
-      "name": "華爾街見聞",
-      "ok": false,
-      "fetched": 0,
-      "kept": 0,
-      "error": "RemoteDisconnected: Remote end closed connection without response"
+      "name": "新浪財經",
+      "ok": true,
+      "fetched": 30,
+      "kept": 6,
+      "error": null
     }
   ],
   "items": [
+    {
+      "time": "2026-12-21 12:14",
+      "title": "OpenAI總裁Greg Brockman轉發貼文，貼文稱：ChatGPT 上的廣告主數量在短短八個月內增長了 300 倍。3 月底，我們開始追蹤 ChatGPT 上的廣告時，僅發現了 602 家廣告主。到 11 月 30 日，這一數字已超過 181,000 家。",
+      "sentiment": "利多",
+      "important": false,
+      "sources": [
+        "新浪財經"
+      ],
+      "corroboration": 1,
+      "impact": "規則式標記：對整體市場情緒偏利多，仍看市場是否認同。"
+    },
+    {
+      "time": "2026-12-21 12:11",
+      "title": "日本20年期國債收益率上升1.5個基點，至3.585%。日本5年期國債收益率下跌1.5個基點，至2.125%。",
+      "sentiment": "利空",
+      "important": false,
+      "sources": [
+        "金十"
+      ],
+      "corroboration": 1,
+      "impact": "規則式標記：對整體市場情緒偏利空，仍看市場是否認同。"
+    },
+    {
+      "time": "2026-12-21 12:10",
+      "title": "5年期日本國債收益率下降1.5個基點，至2.125%。20年期日本國債收益率上升1.5個基點至3.585%。",
+      "sentiment": "中性",
+      "important": false,
+      "sources": [
+        "新浪財經"
+      ],
+      "corroboration": 1,
+      "impact": "規則式標記：對整體市場情緒影響中性，留意後續佐證。"
+    },
+    {
+      "time": "2026-12-21 12:10",
+      "title": "【谷歌AI安全負責人辭職後預警：AI競賽恐釀“切爾諾貝利”式災難】谷歌旗下DeepMind實驗室的可解釋性團隊負責人尼爾·南達公開辭職，警告稱AI公司推進速度過快恐釀出“切爾諾貝利”式災難。他在當地時間12月20日接受採訪時表示，目前尚無法可靠地控制現有AI系統，並擔憂未來可能出現更嚴重的失控風險，甚至不排除人類滅絕這",
+      "sentiment": "利空",
+      "important": false,
+      "sources": [
+        "新浪財經"
+      ],
+      "corroboration": 1,
+      "impact": "規則式標記：對整體市場情緒偏利空，仍看市場是否認同。"
+    },
     {
       "time": "2026-12-21 12:10",
       "title": "何時該賣出股票止損？財經名嘴Cramer揭賣股警訊、揭投資人致富關鍵",
@@ -53,6 +97,17 @@
       ],
       "corroboration": 1,
       "impact": "規則式標記：對整體市場情緒偏利空，仍看市場是否認同。"
+    },
+    {
+      "time": "2026-12-21 12:04",
+      "title": "【特朗普表態“臺灣製造就是中國製造” 臺名嘴：臺灣是中國一部分】美國總統特朗普近日稱，晶片是在臺灣製造的，確切地說，是在中國製造的。臺灣時事評論員介文汲表示，臺灣是中國的一部分，美國1979年以來對臺灣地位的認定就沒變。（日月譚天 ）",
+      "sentiment": "中性",
+      "important": false,
+      "sources": [
+        "新浪財經"
+      ],
+      "corroboration": 1,
+      "impact": "規則式標記：對半導體／SOX 與台股電子影響中性，留意後續佐證。"
     },
     {
       "time": "2026-12-21 12:00",
@@ -82,7 +137,19 @@
       "sentiment": "中性",
       "important": false,
       "sources": [
-        "金十"
+        "金十",
+        "新浪財經"
+      ],
+      "corroboration": 2,
+      "impact": "規則式標記：對整體市場情緒影響中性，留意後續佐證。"
+    },
+    {
+      "time": "2026-12-21 11:52",
+      "title": "【印度Black Box執行長：計劃新增1000名員工】印度埃薩集團（Essar Group）旗下數字基礎設施子公司 Black Box Ltd. 執行長 Sanjeev Verma 表示，公司計劃新增 1,000 名員工，以支援其全球人工智慧（AI）資料中心大單交付及印度本土業務擴張。此前，該公司已獲得來自全球領先超",
+      "sentiment": "中性",
+      "important": false,
+      "sources": [
+        "新浪財經"
       ],
       "corroboration": 1,
       "impact": "規則式標記：對整體市場情緒影響中性，留意後續佐證。"
