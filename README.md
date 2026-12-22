@@ -1,12 +1,17 @@
 # 金十快訊雷達（GitHub Pages 版）
 
-金融市場策略雷達・躺平學習出品。三家免費公開快訊（金十、鉅亨網、華爾街見聞）交叉比對，
+金融市場策略雷達・躺平學習出品。四個分頁：快訊／產業／高手／未來事件。快訊為三家免費公開來源（金十、鉅亨網、新浪財經）交叉比對，
 只留重要消息，結論先行，規則式利多／利空／中性標記，單一來源標「待佐證」。
 
 - `index.html` — 頁面本體，讀同目錄 `data.json`，每 5 分鐘自動重讀。
 - `fetch.py` — 純 Python 標準函式庫抓取腳本，產出 `data.json`；單一來源失敗不影響其他來源。
 - `.github/workflows/update.yml` — GitHub Actions 每 15 分鐘跑一次 `fetch.py`，`data.json` 有變才 commit。
 - `data.json` — 最新快訊資料（由排程自動更新，勿手改）。
+- `events.json` — 未來事件（由 `fetch.py` 產生，勿手改）。
+- `views.json` — 產業看法與高手訊號，**人工整理、非即時**：直接編輯此檔的
+  `industry[]`／`experts[]`（欄位：id、date、title、summary、stance、source_name、
+  source_url、evidence_level、price_confirmation、tags；高手另加 who、why），
+  更新 `updated_at` 與結論句後推送即可，頁面會自動讀取。
 
 ## 上線步驟（一次性，約 5 分鐘）
 

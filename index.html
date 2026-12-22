@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>金十快訊雷達｜金融市場策略雷達</title>
-<meta name="description" content="金十、鉅亨網、新浪財經三家交叉比對的重要快訊，結論先行，利多利空標記。">
+<meta name="description" content="快訊、產業看法、高手訊號與未來事件，結論先行，標證據等級與價格是否確認。">
 <style>
   :root{
     --bg:#eef2f7; --card:#fff; --text:#17202b; --muted:#5b6b7d; --border:#d7e0ea;
@@ -53,16 +53,24 @@
   .tabs button.active{background:var(--accent);border-color:var(--accent);color:#fff}
   .day{font-weight:800;margin:18px 0 8px}
   .tag.高{background:var(--bull)} .tag.中{background:var(--warn)}
+  .tag.偏多{background:var(--bull)} .tag.偏空{background:var(--bear)}
+  .tag.防守{background:var(--warn)} .tag.中性{background:var(--neutral)}
+  .tabs{flex-wrap:wrap} .tabs button{flex:1 1 21%;min-width:70px;padding:11px 4px}
+  .who{margin:0;color:var(--muted);font-size:.92rem}
+  .confirm{margin:8px 0 0;font-size:.92rem}
+  .src a{color:var(--accent)}
 </style>
 </head>
 <body>
 <div class="wrap">
   <div class="brand">金融市場策略雷達 ・ 躺平學習出品</div>
   <h1>快訊雷達</h1>
-  <p class="sub">金十 × 鉅亨網 × 新浪財經交叉比對，只留重要消息，先給結論。每 15 分鐘自動更新，打開頁面每 5 分鐘自動重讀最新資料。</p>
+  <p class="sub">快訊 × 產業看法 × 高手訊號 × 未來事件，先給結論。快訊每 5 分鐘自動重讀；產業與高手為人工整理、非即時。</p>
 
   <nav class="tabs" aria-label="分頁">
-    <button type="button" id="tabNews" class="active">快訊雷達</button>
+    <button type="button" id="tabNews" class="active">快訊</button>
+    <button type="button" id="tabIndustry">產業</button>
+    <button type="button" id="tabExperts">高手</button>
     <button type="button" id="tabEvents">未來事件</button>
   </nav>
   <div id="newsView">
@@ -91,6 +99,33 @@
 
   <main id="list"><p class="empty">讀取快訊中…</p></main>
   </div>
+
+  <div id="industryView" hidden>
+    <section class="card" aria-label="產業結論">
+      <p class="mood" id="indMood">讀取中…</p>
+      <p class="meta" id="indMeta"></p>
+    </section>
+    <nav class="filters" id="indFilters" aria-label="產業立場篩選">
+      <button type="button" data-stance="全部" class="active">全部</button>
+      <button type="button" data-stance="偏多">偏多</button>
+      <button type="button" data-stance="偏空">偏空</button>
+      <button type="button" data-stance="防守">防守</button>
+    </nav>
+    <main id="indList"><p class="empty">讀取產業看法中…</p></main>
+  </div>
+  <div id="expertsView" hidden>
+    <section class="card" aria-label="高手結論">
+      <p class="mood" id="expMood">讀取中…</p>
+      <p class="meta" id="expMeta"></p>
+    </section>
+    <nav class="filters" id="expFilters" aria-label="高手立場篩選">
+      <button type="button" data-stance="全部" class="active">全部</button>
+      <button type="button" data-stance="偏多">偏多</button>
+      <button type="button" data-stance="偏空">偏空</button>
+      <button type="button" data-stance="防守">防守</button>
+    </nav>
+    <main id="expList"><p class="empty">讀取高手訊號中…</p></main>
+  </div>
   <div id="eventsView" hidden>
     <section class="card" aria-label="事件結論">
       <p class="mood" id="evMood">讀取中…</p>
@@ -102,7 +137,9 @@
   <p class="disclaimer">
     資料來源：金十、鉅亨網、新浪財經免費公開層（金十 PLUS 付費內容看不到，可能漏掉 PLUS 獨家快訊）。
     利多／利空為關鍵字規則式標記，單一來源標「待佐證」，同主題多家報導會合併並註明佐證家數。
-    事件日期來自官方排程與主辦單位公布，以官方公布為準，未確認者標待公布。本頁為消息整理與解讀，非投資建議，不構成買賣指令。
+    事件日期來自官方排程與主辦單位公布，以官方公布為準，未確認者標待公布。
+    產業與高手分頁為人工整理、非即時，只摘要加來源連結，不轉貼全文；高手只收有可驗證紀錄或政策訊號源，不收賣課喊單。
+    本頁為消息整理與解讀，非投資建議，不構成買賣指令。
   </p>
 </div>
 
@@ -223,18 +260,78 @@ async function loadEvents(){
   }catch(e){}
   renderEvents();
 }
-function showTab(events){
-  document.getElementById("newsView").hidden = events;
-  document.getElementById("eventsView").hidden = !events;
-  document.getElementById("tabNews").classList.toggle("active", !events);
-  document.getElementById("tabEvents").classList.toggle("active", events);
-  if(events && !evData) loadEvents();
+let viewsData = null;
+const viewStance = { industry: "全部", experts: "全部" };
+function renderViews(kind){
+  const isInd = kind === "industry";
+  const list = document.getElementById(isInd ? "indList" : "expList");
+  const mood = document.getElementById(isInd ? "indMood" : "expMood");
+  const meta = document.getElementById(isInd ? "indMeta" : "expMeta");
+  if(!viewsData){
+    mood.textContent = "人工整理資料暫時讀不到";
+    meta.textContent = "其他分頁不受影響，稍後重新整理再看。";
+    list.innerHTML = '<p class="empty">目前沒有可顯示的內容。</p>';
+    return;
+  }
+  mood.textContent = isInd ? (viewsData.industry_conclusion || "產業看法整理")
+                           : (viewsData.experts_conclusion || "高手訊號整理");
+  meta.textContent = "人工整理、非即時 ・ 最後更新 " + (viewsData.updated_at || "—") +
+    "（台北時間）・ " + (viewsData.note || "");
+  const items = (viewsData[kind] || []).filter(it =>
+    viewStance[kind] === "全部" || it.stance === viewStance[kind]);
+  if(!items.length){ list.innerHTML = '<p class="empty">目前篩選下沒有內容。</p>'; return; }
+  list.innerHTML = items.map(it => {
+    const src = it.source_url
+      ? '<a href="' + esc(it.source_url) + '" target="_blank" rel="noopener">' + esc(it.source_name) + "</a>"
+      : esc(it.source_name);
+    return '<article class="item">' +
+      '<div class="top"><span>' + esc(it.date) + '</span>' +
+      '<span class="tag ' + esc(it.stance) + '">' + esc(it.stance) + "</span>" +
+      "<span>證據：" + esc(it.evidence_level) + "</span></div>" +
+      '<p class="title">' + esc(it.title) + "</p>" +
+      (it.who ? '<p class="who">' + esc(it.who) + "</p>" : "") +
+      (it.why ? '<p class="who">為什麼值得看：' + esc(it.why) + "</p>" : "") +
+      '<p class="impact">' + esc(it.summary) + "</p>" +
+      (it.price_confirmation ? '<p class="confirm"><strong>價格確認：</strong>' + esc(it.price_confirmation) + "</p>" : "") +
+      '<p class="src">來源：' + src +
+      ((it.tags || []).length ? " ・ " + esc(it.tags.join("／")) : "") + "</p></article>";
+  }).join("");
 }
-document.getElementById("tabNews").addEventListener("click", () => showTab(false));
-document.getElementById("tabEvents").addEventListener("click", () => showTab(true));
+async function loadViews(){
+  try{
+    const res = await fetch("views.json?t=" + Date.now(), { cache: "no-store" });
+    if(res.ok) viewsData = await res.json();
+  }catch(e){}
+  renderViews("industry");
+  renderViews("experts");
+}
+for(const [kind, id] of [["industry","indFilters"],["experts","expFilters"]]){
+  document.getElementById(id).addEventListener("click", e => {
+    const btn = e.target.closest("button"); if(!btn) return;
+    viewStance[kind] = btn.dataset.stance;
+    document.querySelectorAll("#" + id + " button")
+      .forEach(b => b.classList.toggle("active", b === btn));
+    renderViews(kind);
+  });
+}
+const TAB_VIEWS = { news: "newsView", industry: "industryView", experts: "expertsView", events: "eventsView" };
+const TAB_BTNS = { news: "tabNews", industry: "tabIndustry", experts: "tabExperts", events: "tabEvents" };
+function showTab(name){
+  for(const k of Object.keys(TAB_VIEWS)){
+    document.getElementById(TAB_VIEWS[k]).hidden = k !== name;
+    document.getElementById(TAB_BTNS[k]).classList.toggle("active", k === name);
+  }
+  if(name === "events" && !evData) loadEvents();
+  if((name === "industry" || name === "experts") && !viewsData) loadViews();
+}
+document.getElementById("tabNews").addEventListener("click", () => showTab("news"));
+document.getElementById("tabIndustry").addEventListener("click", () => showTab("industry"));
+document.getElementById("tabExperts").addEventListener("click", () => showTab("experts"));
+document.getElementById("tabEvents").addEventListener("click", () => showTab("events"));
 
 load();
 loadEvents();
+loadViews();
 setInterval(load, 5 * 60 * 1000);
 setInterval(loadEvents, 5 * 60 * 1000);
 </script>
