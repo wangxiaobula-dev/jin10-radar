@@ -277,8 +277,12 @@ function renderViews(kind){
                            : (viewsData.experts_conclusion || "高手訊號整理");
   meta.textContent = "人工整理、非即時 ・ 最後更新 " + (viewsData.updated_at || "—") +
     "（台北時間）・ " + (viewsData.note || "");
-  const items = (viewsData[kind] || []).filter(it =>
-    viewStance[kind] === "全部" || it.stance === viewStance[kind]);
+  // 產業／高手：依 date 新到舊（新聞在上）；同日保持原順序（stable sort）
+  const items = (viewsData[kind] || [])
+    .map((it, i) => [it, i])
+    .sort((a, b) => String(b[0].date || "").localeCompare(String(a[0].date || "")) || a[1] - b[1])
+    .map(pair => pair[0])
+    .filter(it => viewStance[kind] === "全部" || it.stance === viewStance[kind]);
   if(!items.length){ list.innerHTML = '<p class="empty">目前篩選下沒有內容。</p>'; return; }
   list.innerHTML = items.map(it => {
     const src = it.source_url
