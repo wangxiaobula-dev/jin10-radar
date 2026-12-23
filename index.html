@@ -72,6 +72,13 @@
   .hist-item .top{font-size:.85rem;color:var(--muted);display:flex;gap:8px;align-items:center;flex-wrap:wrap}
   .hist-title{margin:4px 0 2px;font-weight:600;font-size:.98rem}
   .hist-sum{margin:0;color:var(--muted);font-size:.92rem}
+  .stats{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+  .stats span{border:1px solid var(--border);border-radius:8px;padding:3px 10px;
+    font-size:.85rem;color:var(--muted)}
+  .stats strong{color:var(--text)}
+  .tag.hit{background:var(--bull)} .tag.miss{background:var(--bear)}
+  .tag.pending{background:var(--neutral)}
+  .outcome-note{margin:2px 0 0;color:var(--muted);font-size:.88rem}
 </style>
 </head>
 <body>
@@ -300,6 +307,22 @@ function renderViews(kind){
     const src = it.source_url
       ? '<a href="' + esc(it.source_url) + '" target="_blank" rel="noopener">' + esc(it.source_name) + "</a>"
       : esc(it.source_name);
+    // 小統計表：命中率只在有已驗證訊號時顯示百分比並附樣本數，避免 0% 誤導
+    const st = it.stats;
+    const statsHtml = st
+      ? '<div class="stats"><span>訊號 <strong>' + st.signals + '</strong></span>' +
+        '<span>已驗證 <strong>' + st.verified + '</strong></span>' +
+        (st.verified > 0
+          ? '<span>命中 <strong>' + st.hit + "/" + st.verified + "（" +
+            Math.round(st.hit / st.verified * 100) + "%）</strong></span>"
+          : '<span>尚無已驗證訊號</span>') +
+        '<span>待驗證 <strong>' + st.pending + '</strong></span></div>'
+      : "";
+    const outcomeTag = h => {
+      const map = { hit: "命中", miss: "未命中", pending: "待驗證" };
+      return h.outcome && map[h.outcome]
+        ? '<span class="tag ' + esc(h.outcome) + '">' + map[h.outcome] + "</span>" : "";
+    };
     // 過去訊息：history[0] 是卡片最新一筆，下拉只顯示其餘舊訊息（新到舊）
     const past = (it.history || []).slice(1);
     const historyHtml = past.length
@@ -307,9 +330,11 @@ function renderViews(kind){
         past.map(h =>
           '<div class="hist-item"><div class="top"><span>' + esc(h.date) + '</span>' +
           (h.stance ? '<span class="tag ' + esc(h.stance) + '">' + esc(h.stance) + "</span>" : "") +
+          outcomeTag(h) +
           "</div>" +
           '<p class="hist-title">' + esc(h.title) + "</p>" +
           '<p class="hist-sum">' + esc(h.summary) + "</p>" +
+          (h.outcome_note ? '<p class="outcome-note">驗證：' + esc(h.outcome_note) + "</p>" : "") +
           (h.source_url ? '<p class="src"><a href="' + esc(h.source_url) +
             '" target="_blank" rel="noopener">原文連結</a></p>' : "") +
           "</div>").join("") +
@@ -326,7 +351,7 @@ function renderViews(kind){
       (it.price_confirmation ? '<p class="confirm"><strong>價格確認：</strong>' + esc(it.price_confirmation) + "</p>" : "") +
       '<p class="src">來源：' + src +
       ((it.tags || []).length ? " ・ " + esc(it.tags.join("／")) : "") + "</p>" +
-      historyHtml + "</article>";
+      statsHtml + historyHtml + "</article>";
   };
   if(isInd){
     list.innerHTML = sorted.length ? sorted.map(cardHtml).join("")
