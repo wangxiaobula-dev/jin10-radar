@@ -12,6 +12,9 @@
   `industry[]`／`experts[]`（欄位：id、date、title、summary、stance、source_name、
   source_url、evidence_level、price_confirmation、tags；高手另加 who、why），
   更新 `updated_at` 與結論句後推送即可，頁面會自動讀取。
+  排序規則：高手／產業卡片的 `date` = 該對象最新訊息／更新日期，頁面依 `date`
+  新到舊排序，誰更新誰往前排（同日保持陣列順序，更新者放陣列前面）；
+  未來事件維持近到遠，不受此規則影響。
 
 ## 上線步驟（一次性，約 5 分鐘）
 
