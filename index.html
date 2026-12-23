@@ -62,6 +62,16 @@
   .who{margin:0;color:var(--muted);font-size:.92rem}
   .confirm{margin:8px 0 0;font-size:.92rem}
   .src a{color:var(--accent)}
+  .history{margin-top:10px;border-top:1px solid var(--border);padding-top:8px}
+  .history summary{cursor:pointer;color:var(--accent);font-weight:700;font-size:.92rem;
+    padding:6px 0;list-style:none}
+  .history summary::-webkit-details-marker{display:none}
+  .history summary::after{content:" ▾"}
+  .history[open] summary::after{content:" ▴"}
+  .hist-item{border-left:3px solid var(--border);padding:6px 0 6px 12px;margin:8px 0}
+  .hist-item .top{font-size:.85rem;color:var(--muted);display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+  .hist-title{margin:4px 0 2px;font-weight:600;font-size:.98rem}
+  .hist-sum{margin:0;color:var(--muted);font-size:.92rem}
 </style>
 </head>
 <body>
@@ -290,6 +300,21 @@ function renderViews(kind){
     const src = it.source_url
       ? '<a href="' + esc(it.source_url) + '" target="_blank" rel="noopener">' + esc(it.source_name) + "</a>"
       : esc(it.source_name);
+    // 過去訊息：history[0] 是卡片最新一筆，下拉只顯示其餘舊訊息（新到舊）
+    const past = (it.history || []).slice(1);
+    const historyHtml = past.length
+      ? '<details class="history"><summary>過去訊息（' + past.length + '）</summary>' +
+        past.map(h =>
+          '<div class="hist-item"><div class="top"><span>' + esc(h.date) + '</span>' +
+          (h.stance ? '<span class="tag ' + esc(h.stance) + '">' + esc(h.stance) + "</span>" : "") +
+          "</div>" +
+          '<p class="hist-title">' + esc(h.title) + "</p>" +
+          '<p class="hist-sum">' + esc(h.summary) + "</p>" +
+          (h.source_url ? '<p class="src"><a href="' + esc(h.source_url) +
+            '" target="_blank" rel="noopener">原文連結</a></p>' : "") +
+          "</div>").join("") +
+        "</details>"
+      : "";
     return '<article class="item">' +
       '<div class="top"><span>' + esc(it.date) + '</span>' +
       '<span class="tag ' + esc(it.stance) + '">' + esc(it.stance) + "</span>" +
@@ -300,7 +325,8 @@ function renderViews(kind){
       '<p class="impact">' + esc(it.summary) + "</p>" +
       (it.price_confirmation ? '<p class="confirm"><strong>價格確認：</strong>' + esc(it.price_confirmation) + "</p>" : "") +
       '<p class="src">來源：' + src +
-      ((it.tags || []).length ? " ・ " + esc(it.tags.join("／")) : "") + "</p></article>";
+      ((it.tags || []).length ? " ・ " + esc(it.tags.join("／")) : "") + "</p>" +
+      historyHtml + "</article>";
   };
   if(isInd){
     list.innerHTML = sorted.length ? sorted.map(cardHtml).join("")
