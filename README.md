@@ -10,8 +10,12 @@
 - `events.json` — 未來事件（由 `fetch.py` 產生，勿手改）。
 - `views.json` — 產業看法與高手訊號，**人工整理、非即時**：直接編輯此檔的
   `industry[]`／`experts[]`（欄位：id、date、title、summary、stance、source_name、
-  source_url、evidence_level、price_confirmation、tags；高手另加 who、why），
-  更新 `updated_at` 與結論句後推送即可，頁面會自動讀取。
+  source_url、evidence_level、price_confirmation、tags；高手另加 who、why 與
+  indicator），更新 `updated_at` 與結論句後推送即可，頁面會自動讀取。
+  高手分兩區：`indicator: "positive"` = 正向指標（跟著學、當參考），
+  `indicator: "reverse"` = 反向指標（登記驗證、對照價格；目前僅巴逆逆，
+  之後找到再補），未標記者預設正向。頁面先顯示正向區、再反向區，
+  立場篩選同時作用兩區。
   排序規則：高手／產業卡片的 `date` = 該對象最新訊息／更新日期，頁面依 `date`
   新到舊排序，誰更新誰往前排（同日保持陣列順序，更新者放陣列前面）；
   未來事件維持近到遠，不受此規則影響。

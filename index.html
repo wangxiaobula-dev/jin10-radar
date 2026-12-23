@@ -56,6 +56,9 @@
   .tag.偏多{background:var(--bull)} .tag.偏空{background:var(--bear)}
   .tag.防守{background:var(--warn)} .tag.中性{background:var(--neutral)}
   .tabs{flex-wrap:wrap} .tabs button{flex:1 1 21%;min-width:70px;padding:11px 4px}
+  .group-head{margin:22px 0 4px;font-size:1.15rem;font-weight:800}
+  .group-head:first-child{margin-top:4px}
+  .group-note{margin:0 0 10px;color:var(--muted);font-size:.9rem}
   .who{margin:0;color:var(--muted);font-size:.92rem}
   .confirm{margin:8px 0 0;font-size:.92rem}
   .src a{color:var(--accent)}
@@ -277,14 +280,13 @@ function renderViews(kind){
                            : (viewsData.experts_conclusion || "高手訊號整理");
   meta.textContent = "人工整理、非即時 ・ 最後更新 " + (viewsData.updated_at || "—") +
     "（台北時間）・ " + (viewsData.note || "");
-  // 產業／高手：依 date 新到舊（新聞在上）；同日保持原順序（stable sort）
-  const items = (viewsData[kind] || [])
+  // 產業／高手：依 date 新到舊（新聞在上，更新者往前排）；同日保持原順序（stable sort）
+  const sorted = (viewsData[kind] || [])
     .map((it, i) => [it, i])
     .sort((a, b) => String(b[0].date || "").localeCompare(String(a[0].date || "")) || a[1] - b[1])
     .map(pair => pair[0])
     .filter(it => viewStance[kind] === "全部" || it.stance === viewStance[kind]);
-  if(!items.length){ list.innerHTML = '<p class="empty">目前篩選下沒有內容。</p>'; return; }
-  list.innerHTML = items.map(it => {
+  const cardHtml = it => {
     const src = it.source_url
       ? '<a href="' + esc(it.source_url) + '" target="_blank" rel="noopener">' + esc(it.source_name) + "</a>"
       : esc(it.source_name);
@@ -299,6 +301,26 @@ function renderViews(kind){
       (it.price_confirmation ? '<p class="confirm"><strong>價格確認：</strong>' + esc(it.price_confirmation) + "</p>" : "") +
       '<p class="src">來源：' + src +
       ((it.tags || []).length ? " ・ " + esc(it.tags.join("／")) : "") + "</p></article>";
+  };
+  if(isInd){
+    list.innerHTML = sorted.length ? sorted.map(cardHtml).join("")
+      : '<p class="empty">目前篩選下沒有內容。</p>';
+    return;
+  }
+  // 高手分兩區：正向指標（跟著學、當參考）／反向指標（登記驗證、對照價格）
+  // indicator 未標記者預設正向；各區內維持 date 新到舊，立場篩選同時作用兩區
+  const groups = [
+    { key: "positive", name: "正向指標",
+      note: "跟著學、當參考：可查證紀錄與產業情報，當參考不當明牌。" },
+    { key: "reverse", name: "反向指標",
+      note: "驗證用：看她做什麼再對照價格。訊號登記驗證中，反著做目前無證據。" }
+  ];
+  list.innerHTML = groups.map(g => {
+    const items = sorted.filter(it => (it.indicator || "positive") === g.key);
+    return '<h2 class="group-head">' + g.name + "（" + items.length + " 位）</h2>" +
+      '<p class="group-note">' + g.note + "</p>" +
+      (items.length ? items.map(cardHtml).join("")
+                    : '<p class="empty">目前篩選下這一區沒有內容。</p>');
   }).join("");
 }
 async function loadViews(){
