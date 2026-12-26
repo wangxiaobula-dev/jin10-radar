@@ -1,14 +1,104 @@
 {
  "experts": [
   {
+   "date": "2026-12-26",
+   "evidence_level": "表態",
+   "history": [
+    {
+     "date": "2026-12-26",
+     "outcome": "pending",
+     "outcome_note": "表態後未滿觀察期或尚無價格結果證據，待驗證。",
+     "source_url": "https://mimivsjames.substack.com/p/ed8",
+     "stance": "中性",
+     "summary": "立場由偏空轉中性偏謹慎：2026-12-26 公開摘要指標普500跌深後打出雙腳、反彈回7,430點附近，但週線MACD仍在零軸下方、上方套牢平台與下彎均線未改，週線趨勢還沒扭轉。元月機構歸隊後只有兩條路：消化套牢賣壓續彈，或衝壓力區熄火轉箱型整理甚至再回測；不要看到W底就把現金全壓進去，先分辨機構賣壓是真消化還是假期暫時縮手。付費全文只引公開摘要。",
+     "title": "MimiVs James：標普打雙腳但週線趨勢未扭轉，元月看賣壓是否真消化"
+    },
+    {
+     "date": "2026-12-23",
+     "outcome": "pending",
+     "outcome_note": "表態後未滿觀察期或尚無價格結果證據，待驗證。",
+     "source_url": "https://www.facebook.com/realmimivsjames",
+     "stance": "偏空",
+     "summary": "立場偏空（鷹派利率觀點）：2026-12-23 指 PCE 核心通膨壓不下來、甚至可能再墊高，油價回 90 美元附近，聯準會第一季可能再升息兩碼；META 債券利差擴大創紀錄，警戒高融資需求科技股信用風險。",
+     "title": "MimiVs James：核心通膨壓不下來，第一季可能再升息"
+    }
+   ],
+   "id": "exp-mimivsjames-20261223",
+   "indicator": "positive",
+   "price_confirmation": "待驗證：美股12/25聖誕休市、12/26週六，元月機構歸隊後量能與標普能否站穩壓力區才算確認。",
+   "source_name": "MimiVsJames Substack 公開摘要",
+   "source_url": "https://mimivsjames.substack.com/p/ed8",
+   "stance": "中性",
+   "stats": {
+    "hit": 0,
+    "pending": 2,
+    "signals": 2,
+    "verified": 0
+   },
+   "summary": "立場由偏空轉中性偏謹慎：2026-12-26 公開摘要指標普500跌深後打出雙腳、反彈回7,430點附近，但週線MACD仍在零軸下方、上方套牢平台與下彎均線未改，週線趨勢還沒扭轉。元月機構歸隊後只有兩條路：消化套牢賣壓續彈，或衝壓力區熄火轉箱型整理甚至再回測；不要看到W底就把現金全壓進去，先分辨機構賣壓是真消化還是假期暫時縮手。付費全文只引公開摘要。",
+   "tags": [
+    "總經",
+    "利率",
+    "量化模型",
+    "通膨"
+   ],
+   "title": "MimiVs James：標普打雙腳但週線趨勢未扭轉，元月看賣壓是否真消化",
+   "who": "Facebook 4.9 萬追蹤，宏觀經濟＋量化模型＋資料科學，附 Substack 專欄。總經數據模型層，不是交易員。",
+   "why": "與李鎮宇互補：李鎮宇機構視角，他是數據模型視角，補利率與信用利差判斷；有 Thinkific 課程平台與訂閱導流、個股推薦導向付費文章，商業訂閱成分已標明，本站只引公開貼文。"
+  },
+  {
    "date": "2026-12-24",
    "evidence_level": "表態",
+   "history": [
+    {
+     "date": "2026-12-24",
+     "outcome": "pending",
+     "outcome_note": "表態後未滿觀察期或尚無價格結果證據，待驗證。",
+     "source_url": "https://www.facebook.com/DieWithoutBang/posts/pfbid0uEBRbY76kqNj5ktzXPMZMVj8L68VyAT8NnE1A4bFRVhZna2JwbeaSNcbJFzBXwQGl",
+     "stance": "偏多",
+     "summary": "偏多延續：2026-12-24 台股反彈 768.89 點，她發文宣告「冥燈迷信破除」，先前買進的中華資安、台積電、台達電、聯發科全數收紅，自述資安已獲利賣出一點、三本柱回血，認為外資買超、夜盤空單未增「這次一定穩了」。本站登記驗證中，單日翻紅不等於迷因推翻。",
+     "title": "巴逆逆：三本柱加資安全面翻紅，宣告冥燈迷信破除"
+    },
+    {
+     "date": "2026-12-23",
+     "outcome": "pending",
+     "outcome_note": "剛登記／未滿觀察期，待價格驗證。",
+     "source_url": "",
+     "stance": "偏多",
+     "summary": "2026-12-21 由偏空轉看多台股，12/21 登記買正2／ETF、12/22 買台積電／聯發科／台達電，12/23 再買中華資安，偏多立場延續。「超級反指標」迷因由本站驗證站追蹤中，反著做目前無證據支持。",
+     "title": "巴逆逆：連買權值股後再加買中華資安，偏多延續"
+    },
+    {
+     "date": "2026-12-22",
+     "outcome": "pending",
+     "outcome_note": "剛登記／未滿觀察期，待價格驗證。",
+     "source_url": "",
+     "stance": "偏多",
+     "summary": "登記買進台積電、聯發科、台達電，偏多立場延續。",
+     "title": "巴逆逆：買台積電／聯發科／台達電"
+    },
+    {
+     "date": "2026-12-21",
+     "outcome": "pending",
+     "outcome_note": "剛登記／未滿觀察期，待價格驗證。",
+     "source_url": "",
+     "stance": "偏多",
+     "summary": "由偏空轉看多台股，登記買進正2／ETF。",
+     "title": "巴逆逆：由偏空轉看多，買正2／ETF"
+    }
+   ],
    "id": "exp-banini-20261223",
    "indicator": "reverse",
    "price_confirmation": "12/24 四檔全收紅（台達電 +4.55%、台積電 +2.66%、中華資安 +1.93%、聯發科 +0.14%），短線價格與偏多一致；長期以驗證站統計為準。",
    "source_name": "巴逆逆公開發文（本站驗證站追蹤）",
    "source_url": "",
    "stance": "偏多",
+   "stats": {
+    "hit": 0,
+    "pending": 3,
+    "signals": 3,
+    "verified": 0
+   },
    "summary": "偏多延續：2026-12-24 台股反彈 768.89 點，她發文宣告「冥燈迷信破除」，先前買進的中華資安、台積電、台達電、聯發科全數收紅，自述資安已獲利賣出一點、三本柱回血，認為外資買超、夜盤空單未增「這次一定穩了」。本站登記驗證中，單日翻紅不等於迷因推翻。",
    "tags": [
     "巴逆逆",
@@ -18,61 +108,43 @@
    ],
    "title": "巴逆逆：三本柱加資安全面翻紅，宣告冥燈迷信破除",
    "who": "台灣股市網紅，公開發表多空看法，社群影響力大。",
-   "why": "值得看不是因為準，而是本站用回測驗證迷因真假：訊號留紀錄、事後對照市場，結論可能推翻迷因。",
-   "history": [
-    {
-     "date": "2026-12-24",
-     "title": "巴逆逆：三本柱加資安全面翻紅，宣告冥燈迷信破除",
-     "summary": "偏多延續：2026-12-24 台股反彈 768.89 點，她發文宣告「冥燈迷信破除」，先前買進的中華資安、台積電、台達電、聯發科全數收紅，自述資安已獲利賣出一點、三本柱回血，認為外資買超、夜盤空單未增「這次一定穩了」。本站登記驗證中，單日翻紅不等於迷因推翻。",
-     "stance": "偏多",
-     "source_url": "https://www.facebook.com/DieWithoutBang/posts/pfbid0uEBRbY76kqNj5ktzXPMZMVj8L68VyAT8NnE1A4bFRVhZna2JwbeaSNcbJFzBXwQGl",
-     "outcome": "pending",
-     "outcome_note": "表態後未滿觀察期或尚無價格結果證據，待驗證。"
-    },
-    {
-     "date": "2026-12-23",
-     "title": "巴逆逆：連買權值股後再加買中華資安，偏多延續",
-     "summary": "2026-12-21 由偏空轉看多台股，12/21 登記買正2／ETF、12/22 買台積電／聯發科／台達電，12/23 再買中華資安，偏多立場延續。「超級反指標」迷因由本站驗證站追蹤中，反著做目前無證據支持。",
-     "stance": "偏多",
-     "source_url": "",
-     "outcome": "pending",
-     "outcome_note": "剛登記／未滿觀察期，待價格驗證。"
-    },
-    {
-     "date": "2026-12-22",
-     "title": "巴逆逆：買台積電／聯發科／台達電",
-     "summary": "登記買進台積電、聯發科、台達電，偏多立場延續。",
-     "stance": "偏多",
-     "source_url": "",
-     "outcome": "pending",
-     "outcome_note": "剛登記／未滿觀察期，待價格驗證。"
-    },
-    {
-     "date": "2026-12-21",
-     "title": "巴逆逆：由偏空轉看多，買正2／ETF",
-     "summary": "由偏空轉看多台股，登記買進正2／ETF。",
-     "stance": "偏多",
-     "source_url": "",
-     "outcome": "pending",
-     "outcome_note": "剛登記／未滿觀察期，待價格驗證。"
-    }
-   ],
-   "stats": {
-    "signals": 3,
-    "verified": 0,
-    "hit": 0,
-    "pending": 3
-   }
+   "why": "值得看不是因為準，而是本站用回測驗證迷因真假：訊號留紀錄、事後對照市場，結論可能推翻迷因。"
   },
   {
    "date": "2026-12-24",
    "evidence_level": "表態",
+   "history": [
+    {
+     "date": "2026-12-24",
+     "outcome": "pending",
+     "outcome_note": "表態後未滿觀察期或尚無價格結果證據，待驗證。",
+     "source_url": "https://news.tvbs.com.tw/money/4070066",
+     "stance": "防守",
+     "summary": "立場防守偏謹慎：2026-12-24 下午發文示警，傳中國三大雲端買家（阿里巴巴、字節跳動、騰訊）與三星、SK海力士重談多年期記憶體長約、計畫縮減規模並要求調價（韓媒揭露、未經公司證實，待佐證），多年期鎖價長約機制首度出現裂縫。原因一，美國出口管制擴大到東南亞等地海外算力中心，削弱中國廠對 HBM／DDR5／NAND 的拉貨；原因二，長鑫、長江存儲國產替代逐步成熟。他對記憶體多頭轉趨保守，2027 是關鍵觀察期，HBM 與一般 DRAM／NAND 要分開看。",
+     "title": "陸行之：記憶體鎖價長約首現裂縫，2027 是關鍵"
+    },
+    {
+     "date": "2026-12-19",
+     "outcome": "pending",
+     "outcome_note": "表態後未滿觀察期或尚無價格結果證據，待驗證。",
+     "source_url": "https://www.facebook.com/andrew.semis.techs",
+     "stance": "防守",
+     "summary": "立場防守偏謹慎：2026-12-19 指中國雲端大廠重談／削減三星、SK 海力士記憶體長約，出口管制與國產替代影響 HBM／DDR5／NAND，同日分析輝達 GPU 租賃分潤；2026-12-18 認為美光毛利率接近峰值、由漲價驅動轉產能驅動，對大幅佈局記憶體持保留。2026-12-11 太報引述其統計：台灣半導體 11 月營收年增加速產業砍半，僅 CCL／PCB、WiFi、CoWoS 設備、光通訊加速，記憶體等降溫，台積電 Q4 營收恐難達財測高標。",
+     "title": "陸行之：美光毛利率近峰值，記憶體降速"
+    }
+   ],
    "id": "exp-andrew-lu-20261219",
    "indicator": "positive",
    "price_confirmation": "待驗證：台美股 12/25 休市，長約重談未經公司證實，待開盤後記憶體族群股價與後續報導驗證。",
    "source_name": "Facebook「陸行之 Andrew Lu on global semis and techs」",
    "source_url": "https://www.facebook.com/andrew.semis.techs",
    "stance": "防守",
+   "stats": {
+    "hit": 0,
+    "pending": 2,
+    "signals": 2,
+    "verified": 0
+   },
    "summary": "立場防守偏謹慎：2026-12-24 下午發文示警，傳中國三大雲端買家（阿里巴巴、字節跳動、騰訊）與三星、SK海力士重談多年期記憶體長約、計畫縮減規模並要求調價（韓媒揭露、未經公司證實，待佐證），多年期鎖價長約機制首度出現裂縫。原因一，美國出口管制擴大到東南亞等地海外算力中心，削弱中國廠對 HBM／DDR5／NAND 的拉貨；原因二，長鑫、長江存儲國產替代逐步成熟。他對記憶體多頭轉趨保守，2027 是關鍵觀察期，HBM 與一般 DRAM／NAND 要分開看。",
    "tags": [
     "半導體",
@@ -82,43 +154,88 @@
    ],
    "title": "陸行之：記憶體鎖價長約首現裂縫，2027 是關鍵",
    "who": "前外資知名半導體分析師，Facebook「陸行之 Andrew Lu on global semis and techs」7.5 萬追蹤，Substack 2 萬訂閱。半導體產業分析，不是交易員。",
-   "why": "與郭明錤互補：郭看蘋果供應鏈，陸看記憶體與 AI 晶片全產業，強項是營收數據追蹤；無賣課喊單群組招募（Substack 有付費訂閱，公開貼文為完整觀點）。",
+   "why": "與郭明錤互補：郭看蘋果供應鏈，陸看記憶體與 AI 晶片全產業，強項是營收數據追蹤；無賣課喊單群組招募（Substack 有付費訂閱，公開貼文為完整觀點）。"
+  },
+  {
+   "date": "2026-12-24",
+   "evidence_level": "表態",
    "history": [
     {
      "date": "2026-12-24",
-     "title": "陸行之：記憶體鎖價長約首現裂縫，2027 是關鍵",
-     "summary": "立場防守偏謹慎：2026-12-24 下午發文示警，傳中國三大雲端買家（阿里巴巴、字節跳動、騰訊）與三星、SK海力士重談多年期記憶體長約、計畫縮減規模並要求調價（韓媒揭露、未經公司證實，待佐證），多年期鎖價長約機制首度出現裂縫。原因一，美國出口管制擴大到東南亞等地海外算力中心，削弱中國廠對 HBM／DDR5／NAND 的拉貨；原因二，長鑫、長江存儲國產替代逐步成熟。他對記憶體多頭轉趨保守，2027 是關鍵觀察期，HBM 與一般 DRAM／NAND 要分開看。",
-     "stance": "防守",
-     "source_url": "https://news.tvbs.com.tw/money/4070066",
      "outcome": "pending",
-     "outcome_note": "表態後未滿觀察期或尚無價格結果證據，待驗證。"
+     "outcome_note": "表態後未滿觀察期或尚無價格結果證據，待驗證。",
+     "source_url": "https://news.ebc.net.tw/news/business/587342",
+     "stance": "防守",
+     "summary": "立場防守延續：2026-12-24 CMoney節目經東森轉載，他指2027主軸不變但選股邏輯改變，從缺貨漲價轉向應用落地與獲利兌現，點名資安、網通、工業電腦、低軌衛星、機器人、生技六大產業；漲價會逼客戶找替代、刺激供應商擴產，股價已反映預期時財報好也未必推升評價。AI基建供應鏈續追電力、融資與資本支出，優先找成長預期仍有上修空間、能用財報證明實力的企業。",
+     "title": "沈萬鈞：2027換劇本，漲價退燒、六大應用產業接棒"
     },
     {
-     "date": "2026-12-19",
-     "title": "陸行之：美光毛利率近峰值，記憶體降速",
-     "summary": "立場防守偏謹慎：2026-12-19 指中國雲端大廠重談／削減三星、SK 海力士記憶體長約，出口管制與國產替代影響 HBM／DDR5／NAND，同日分析輝達 GPU 租賃分潤；2026-12-18 認為美光毛利率接近峰值、由漲價驅動轉產能驅動，對大幅佈局記憶體持保留。2026-12-11 太報引述其統計：台灣半導體 11 月營收年增加速產業砍半，僅 CCL／PCB、WiFi、CoWoS 設備、光通訊加速，記憶體等降溫，台積電 Q4 營收恐難達財測高標。",
-     "stance": "防守",
-     "source_url": "https://www.facebook.com/andrew.semis.techs",
+     "date": "2026-12-15",
      "outcome": "pending",
-     "outcome_note": "表態後未滿觀察期或尚無價格結果證據，待驗證。"
+     "outcome_note": "表態後未滿觀察期或尚無價格結果證據，待驗證。",
+     "source_url": "https://www.facebook.com/profile.php?id=61578106860333",
+     "stance": "防守",
+     "summary": "立場防守：2026-12-15 鏡週刊報導其今年靠記憶體／CCL／ABF 漲價股報酬約 160%（據報導數字）、6 月已減碼；明年完全不看好漲價股，理由是供給增加、缺料改善後失去動能，轉看 AI 應用與新技術。漲價四階段：獲利成長→評價調高→法人加碼→外資看多。",
+     "title": "沈萬鈞：明年不看好漲價股，6 月已減碼"
     }
    ],
+   "id": "exp-shen-wanjun-20261215",
+   "indicator": "positive",
+   "price_confirmation": "待驗證：12/25台股休市，六大產業與漲價股相對強弱待12/28開盤後驗證。",
+   "source_name": "CMoney節目（東森新聞2026-12-24轉載）",
+   "source_url": "https://news.ebc.net.tw/news/business/587342",
+   "stance": "防守",
    "stats": {
-    "signals": 2,
-    "verified": 0,
     "hit": 0,
-    "pending": 2
-   }
+    "pending": 2,
+    "signals": 2,
+    "verified": 0
+   },
+   "summary": "立場防守延續：2026-12-24 CMoney節目經東森轉載，他指2027主軸不變但選股邏輯改變，從缺貨漲價轉向應用落地與獲利兌現，點名資安、網通、工業電腦、低軌衛星、機器人、生技六大產業；漲價會逼客戶找替代、刺激供應商擴產，股價已反映預期時財報好也未必推升評價。AI基建供應鏈續追電力、融資與資本支出，優先找成長預期仍有上修空間、能用財報證明實力的企業。",
+   "tags": [
+    "法人",
+    "漲價循環",
+    "產業分析"
+   ],
+   "title": "沈萬鈞：2027換劇本，漲價退燒、六大應用產業接棒",
+   "who": "台積電工程師出身，18 年法人操盤、18 座台灣基金金鑽獎、國際財資雜誌 2018 亞洲最佳基金經理人，管過 300 億台幣基金；2023 年離開基金圈自己操盤（鈞弘資本執行長）。Facebook 已驗證帳號 6.8 萬追蹤。",
+   "why": "漲價循環專家，親自拜訪公司掌握供需，產業觀點值得對照族群分頁；但有產業交流社群與講堂／私享會宣傳，商業導流成分較高，本站引用只取產業觀點。"
   },
   {
    "date": "2026-12-23",
    "evidence_level": "表態",
+   "history": [
+    {
+     "date": "2026-12-23",
+     "outcome": "pending",
+     "outcome_note": "表態後未滿觀察期或尚無價格結果證據，待驗證。",
+     "source_url": "https://www.facebook.com/reel/1416554117044985/",
+     "stance": "中性",
+     "summary": "立場中性偏謹慎：2026-12-23 台股跌 1,396 點、外資買超逾 104 億元，他拆解逾半來自高股息 ETF（0056、00919）換股買金融股，買跌停股約 79 億元、台積電買超為近 19 次大跌最低，可能是還券而非積極買進；2009 年以來外資大跌買超後 23 次有 10 次再跌逾 5%，不必然是底部，等 12/29 ETF 換股完成再看真實態度。",
+     "title": "價值股雷達：外資挑著買，還不能說整個回來"
+    },
+    {
+     "date": "2026-12-22",
+     "outcome": "pending",
+     "outcome_note": "表態後未滿觀察期或尚無價格結果證據，待驗證。",
+     "source_url": "https://www.facebook.com/ValueRadarTWFB",
+     "stance": "中性",
+     "summary": "立場中性，研究記錄型不喊方向：2026-12-22 拆倉和法說會與財報，抓獲利與實際現金流、應收款項的落差；同日分析出口管制法案對台灣伺服器廠與台積電的影響，並整理黃仁勳致員工信。",
+     "title": "價值股雷達：拆法說與財報，抓獲利與現金流落差"
+    }
+   ],
    "id": "exp-value-radar-20261222",
    "indicator": "positive",
    "price_confirmation": "台股 12/24 反彈 768.89 點站回 38,040，短線買盤承接；外資是否真回流待 12/29 ETF 換股後驗證。",
    "source_name": "Facebook「價值股雷達」",
    "source_url": "https://www.facebook.com/ValueRadarTWFB",
    "stance": "中性",
+   "stats": {
+    "hit": 0,
+    "pending": 2,
+    "signals": 2,
+    "verified": 0
+   },
    "summary": "立場中性偏謹慎：2026-12-23 台股跌 1,396 點、外資買超逾 104 億元，他拆解逾半來自高股息 ETF（0056、00919）換股買金融股，買跌停股約 79 億元、台積電買超為近 19 次大跌最低，可能是還券而非積極買進；2009 年以來外資大跌買超後 23 次有 10 次再跌逾 5%，不必然是底部，等 12/29 ETF 換股完成再看真實態度。",
    "tags": [
     "法說會",
@@ -127,43 +244,43 @@
    ],
    "title": "價值股雷達：外資挑著買，還不能說整個回來",
    "who": "Facebook 已驗證帳號 4.9 萬追蹤，用數字與歷史講台美股、濃縮法說會重點。法說會濃縮與逐家財報拆解源。",
-   "why": "與張明輝互補：張看財報大原則，他逐家拆法說與財報數字；明言不喊單、不報明牌、不開群組，但有付費訂閱機制，本站引用只取公開貼文。",
-   "history": [
-    {
-     "date": "2026-12-23",
-     "title": "價值股雷達：外資挑著買，還不能說整個回來",
-     "summary": "立場中性偏謹慎：2026-12-23 台股跌 1,396 點、外資買超逾 104 億元，他拆解逾半來自高股息 ETF（0056、00919）換股買金融股，買跌停股約 79 億元、台積電買超為近 19 次大跌最低，可能是還券而非積極買進；2009 年以來外資大跌買超後 23 次有 10 次再跌逾 5%，不必然是底部，等 12/29 ETF 換股完成再看真實態度。",
-     "stance": "中性",
-     "source_url": "https://www.facebook.com/reel/1416554117044985/",
-     "outcome": "pending",
-     "outcome_note": "表態後未滿觀察期或尚無價格結果證據，待驗證。"
-    },
-    {
-     "date": "2026-12-22",
-     "title": "價值股雷達：拆法說與財報，抓獲利與現金流落差",
-     "summary": "立場中性，研究記錄型不喊方向：2026-12-22 拆倉和法說會與財報，抓獲利與實際現金流、應收款項的落差；同日分析出口管制法案對台灣伺服器廠與台積電的影響，並整理黃仁勳致員工信。",
-     "stance": "中性",
-     "source_url": "https://www.facebook.com/ValueRadarTWFB",
-     "outcome": "pending",
-     "outcome_note": "表態後未滿觀察期或尚無價格結果證據，待驗證。"
-    }
-   ],
-   "stats": {
-    "signals": 2,
-    "verified": 0,
-    "hit": 0,
-    "pending": 2
-   }
+   "why": "與張明輝互補：張看財報大原則，他逐家拆法說與財報數字；明言不喊單、不報明牌、不開群組，但有付費訂閱機制，本站引用只取公開貼文。"
   },
   {
    "date": "2026-12-23",
    "evidence_level": "表態",
+   "history": [
+    {
+     "date": "2026-12-23",
+     "outcome": "pending",
+     "outcome_note": "表態後未滿觀察期或尚無價格結果證據，待驗證。",
+     "source_url": "https://unclestocknotes.substack.com/p/2027-7e3",
+     "stance": "中性",
+     "summary": "立場中性偏謹慎：2026-12-23 認為美股反彈是真的、反轉還沒被確認，策略參與但不追價、分批保留子彈；出口管制法案方面他不認為川普不簽，研判美規架構相關公司對中國營收都會受影響，範圍比外界以為更廣。付費內容只引公開摘要。",
+     "title": "大叔美股筆記：反彈是真的，反轉還沒確認"
+    },
+    {
+     "date": "2026-12-22",
+     "outcome": "pending",
+     "outcome_note": "表態後未滿觀察期或尚無價格結果證據，待驗證。",
+     "source_url": "https://www.facebook.com/Unclestocknotess",
+     "stance": "中性",
+     "summary": "立場中性偏謹慎：2026-12-22 解析美國晶片出口管制法案管制重點、輝達 Vera Rubin 租賃／保留所有權提案（政府尚未批准），並整理黃仁勳給員工的信。本站只摘要觀點、不轉貼其個人持股操作。",
+     "title": "大叔美股筆記：出口管制與輝達租賃提案解析"
+    }
+   ],
    "id": "exp-uncle-stock-20261222",
    "indicator": "positive",
    "price_confirmation": "美股與台股 12/24 反彈，參與不追價與價格一致；反轉是否確認待均線與廣度驗證。",
    "source_name": "Facebook「大叔美股筆記 Uncle Investment Note」",
    "source_url": "https://www.facebook.com/Unclestocknotess",
    "stance": "中性",
+   "stats": {
+    "hit": 0,
+    "pending": 2,
+    "signals": 2,
+    "verified": 0
+   },
    "summary": "立場中性偏謹慎：2026-12-23 認為美股反彈是真的、反轉還沒被確認，策略參與但不追價、分批保留子彈；出口管制法案方面他不認為川普不簽，研判美規架構相關公司對中國營收都會受影響，範圍比外界以為更廣。付費內容只引公開摘要。",
    "tags": [
     "美股",
@@ -172,80 +289,34 @@
    ],
    "title": "大叔美股筆記：反彈是真的，反轉還沒確認",
    "who": "旅居美國的美股評論者，Facebook 已驗證帳號 28 萬追蹤。美股評論源，不是可查證績效的操盤手。",
-   "why": "補美股第一手政策與個股動態視角；無賣課無群組，明說沒有 LINE 群、不私訊給標的，但會公開個人買賣操作，本站只摘要觀點、不轉貼持股操作。",
-   "history": [
-    {
-     "date": "2026-12-23",
-     "title": "大叔美股筆記：反彈是真的，反轉還沒確認",
-     "summary": "立場中性偏謹慎：2026-12-23 認為美股反彈是真的、反轉還沒被確認，策略參與但不追價、分批保留子彈；出口管制法案方面他不認為川普不簽，研判美規架構相關公司對中國營收都會受影響，範圍比外界以為更廣。付費內容只引公開摘要。",
-     "stance": "中性",
-     "source_url": "https://unclestocknotes.substack.com/p/2027-7e3",
-     "outcome": "pending",
-     "outcome_note": "表態後未滿觀察期或尚無價格結果證據，待驗證。"
-    },
-    {
-     "date": "2026-12-22",
-     "title": "大叔美股筆記：出口管制與輝達租賃提案解析",
-     "summary": "立場中性偏謹慎：2026-12-22 解析美國晶片出口管制法案管制重點、輝達 Vera Rubin 租賃／保留所有權提案（政府尚未批准），並整理黃仁勳給員工的信。本站只摘要觀點、不轉貼其個人持股操作。",
-     "stance": "中性",
-     "source_url": "https://www.facebook.com/Unclestocknotess",
-     "outcome": "pending",
-     "outcome_note": "表態後未滿觀察期或尚無價格結果證據，待驗證。"
-    }
-   ],
-   "stats": {
-    "signals": 2,
-    "verified": 0,
-    "hit": 0,
-    "pending": 2
-   }
+   "why": "補美股第一手政策與個股動態視角；無賣課無群組，明說沒有 LINE 群、不私訊給標的，但會公開個人買賣操作，本站只摘要觀點、不轉貼持股操作。"
   },
   {
    "date": "2026-12-23",
    "evidence_level": "表態",
-   "id": "exp-mimivsjames-20261223",
-   "indicator": "positive",
-   "price_confirmation": "台股 12/23 跌 1,396 點、油價回 90 美元附近，鷹派利率警戒與價格一致，待今晚 PCE 驗證。",
-   "source_name": "Facebook「MimiVs James」",
-   "source_url": "https://www.facebook.com/realmimivsjames",
-   "stance": "偏空",
-   "summary": "立場偏空（鷹派利率觀點）：2026-12-23 指 PCE 核心通膨壓不下來、甚至可能再墊高，油價回 90 美元附近，聯準會第一季可能再升息兩碼；META 債券利差擴大創紀錄，警戒高融資需求科技股信用風險。",
-   "tags": [
-    "總經",
-    "利率",
-    "量化模型",
-    "通膨"
-   ],
-   "title": "MimiVs James：核心通膨壓不下來，第一季可能再升息",
-   "who": "Facebook 4.9 萬追蹤，宏觀經濟＋量化模型＋資料科學，附 Substack 專欄。總經數據模型層，不是交易員。",
-   "why": "與李鎮宇互補：李鎮宇機構視角，他是數據模型視角，補利率與信用利差判斷；有 Thinkific 課程平台與訂閱導流、個股推薦導向付費文章，商業訂閱成分已標明，本站只引公開貼文。",
    "history": [
     {
      "date": "2026-12-23",
-     "title": "MimiVs James：核心通膨壓不下來，第一季可能再升息",
-     "summary": "立場偏空（鷹派利率觀點）：2026-12-23 指 PCE 核心通膨壓不下來、甚至可能再墊高，油價回 90 美元附近，聯準會第一季可能再升息兩碼；META 債券利差擴大創紀錄，警戒高融資需求科技股信用風險。",
-     "stance": "偏空",
-     "source_url": "https://www.facebook.com/realmimivsjames",
      "outcome": "pending",
-     "outcome_note": "表態後未滿觀察期或尚無價格結果證據，待驗證。"
+     "outcome_note": "表態後未滿觀察期或尚無價格結果證據，待驗證。",
+     "source_url": "https://www.threads.com/@kaopaotishi",
+     "stance": "中性",
+     "summary": "立場中性（紀律派），不給方向、不給標的：2026-12-23 08:00 主張部位虧損果斷出場，獲利敢續抱或加碼並適時離場，控制虧損是長期存活關鍵；2026-12-22 指害怕虧損、及時出場，不對虧損死扛。",
+     "title": "高拋低吸：虧損果斷出場，控制虧損才活得久"
     }
    ],
-   "stats": {
-    "signals": 1,
-    "verified": 0,
-    "hit": 0,
-    "pending": 1
-   }
-  },
-  {
-   "date": "2026-12-23",
-   "evidence_level": "表態",
    "id": "exp-kaopaotishi-20261223",
    "indicator": "positive",
    "price_confirmation": "紀律派觀點不直接對應價格，價值在提醒及時出場與控制虧損。",
    "source_name": "Threads「高拋低吸 @kaopaotishi」",
    "source_url": "https://www.threads.com/@kaopaotishi",
    "stance": "中性",
+   "stats": {
+    "hit": 0,
+    "pending": 1,
+    "signals": 1,
+    "verified": 0
+   },
    "summary": "立場中性（紀律派），不給方向、不給標的：2026-12-23 08:00 主張部位虧損果斷出場，獲利敢續抱或加碼並適時離場，控制虧損是長期存活關鍵；2026-12-22 指害怕虧損、及時出場，不對虧損死扛。",
    "tags": [
     "交易心理",
@@ -254,34 +325,43 @@
    ],
    "title": "高拋低吸：虧損果斷出場，控制虧損才活得久",
    "who": "Threads 2.8 萬粉絲，講交易心理與虧損控制。紀律／交易心理層，不是產業或方向訊號源。",
-   "why": "補高手區的紀律層：不報牌、不代操、不開課、不叫人買比特幣，並警告冒用招群詐騙；價值在提醒出場與虧損控制。",
-   "history": [
-    {
-     "date": "2026-12-23",
-     "title": "高拋低吸：虧損果斷出場，控制虧損才活得久",
-     "summary": "立場中性（紀律派），不給方向、不給標的：2026-12-23 08:00 主張部位虧損果斷出場，獲利敢續抱或加碼並適時離場，控制虧損是長期存活關鍵；2026-12-22 指害怕虧損、及時出場，不對虧損死扛。",
-     "stance": "中性",
-     "source_url": "https://www.threads.com/@kaopaotishi",
-     "outcome": "pending",
-     "outcome_note": "表態後未滿觀察期或尚無價格結果證據，待驗證。"
-    }
-   ],
-   "stats": {
-    "signals": 1,
-    "verified": 0,
-    "hit": 0,
-    "pending": 1
-   }
+   "why": "補高手區的紀律層：不報牌、不代操、不開課、不叫人買比特幣，並警告冒用招群詐騙；價值在提醒出場與虧損控制。"
   },
   {
    "date": "2026-12-22",
    "evidence_level": "表態",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "outcome": "pending",
+     "outcome_note": "表態後未滿觀察期或尚無價格結果證據，待驗證。",
+     "source_url": "https://www.storm.mg/article/11193586",
+     "stance": "中性",
+     "summary": "立場中性偏謹慎：2026-12-22 發文（媒體 12/23 報導）指川普與盧特尼克強調晶片製造地台灣，可能是為 2027 年民主黨接掌國會後的究責壓力預建政治防禦；示警 2027 年三大風險：輝達公司治理與高層去留、出口管制進一步加嚴影響 GPU 出貨、美中經貿摩擦升級（稀土、關稅、供應鏈）。短期股市影響有限。",
+     "title": "郭明錤：2027 半導體三大風險，管制仍有加嚴空間"
+    },
+    {
+     "date": "2026-12-21",
+     "outcome": "pending",
+     "outcome_note": "表態後未滿觀察期或尚無價格結果證據，待驗證。",
+     "source_url": "https://www.facebook.com/profile.php?id=61573992511738",
+     "stance": "中性",
+     "summary": "立場中性偏謹慎：2026-12-21 討論美國官員就 AI 晶片走私與國安議題，將焦點轉向晶片製造地台灣的可能原因。X @mingchikuo 同步發文。",
+     "title": "郭明錤：AI 晶片走私焦點轉向台灣，偏謹慎"
+    }
+   ],
    "id": "exp-kuo-mingchi-20261221",
    "indicator": "positive",
    "price_confirmation": "法案待川普簽署、台股 12/23 重挫後 12/24 反彈，風險未落地，待簽署與調查進展驗證。",
    "source_name": "Facebook「郭明錤｜Ming-Chi Kuo」",
    "source_url": "https://www.facebook.com/profile.php?id=61573992511738",
    "stance": "中性",
+   "stats": {
+    "hit": 0,
+    "pending": 2,
+    "signals": 2,
+    "verified": 0
+   },
    "summary": "立場中性偏謹慎：2026-12-22 發文（媒體 12/23 報導）指川普與盧特尼克強調晶片製造地台灣，可能是為 2027 年民主黨接掌國會後的究責壓力預建政治防禦；示警 2027 年三大風險：輝達公司治理與高層去留、出口管制進一步加嚴影響 GPU 出貨、美中經貿摩擦升級（稀土、關稅、供應鏈）。短期股市影響有限。",
    "tags": [
     "產業分析",
@@ -291,116 +371,34 @@
    ],
    "title": "郭明錤：2027 半導體三大風險，管制仍有加嚴空間",
    "who": "香港天風國際證券分析師（2018-06-12 至今），Facebook 已驗證帳號 2.4 萬追蹤。產業分析／供應鏈情報源，不是交易員。",
-   "why": "蘋果供應鏈知名分析師，供應鏈情報常被國際媒體引用；預測有時會修正，適合當情報源事後驗證，不適合當買賣依據。無賣課、無喊單、無群組招募。",
-   "history": [
-    {
-     "date": "2026-12-22",
-     "title": "郭明錤：2027 半導體三大風險，管制仍有加嚴空間",
-     "summary": "立場中性偏謹慎：2026-12-22 發文（媒體 12/23 報導）指川普與盧特尼克強調晶片製造地台灣，可能是為 2027 年民主黨接掌國會後的究責壓力預建政治防禦；示警 2027 年三大風險：輝達公司治理與高層去留、出口管制進一步加嚴影響 GPU 出貨、美中經貿摩擦升級（稀土、關稅、供應鏈）。短期股市影響有限。",
-     "stance": "中性",
-     "source_url": "https://www.storm.mg/article/11193586",
-     "outcome": "pending",
-     "outcome_note": "表態後未滿觀察期或尚無價格結果證據，待驗證。"
-    },
-    {
-     "date": "2026-12-21",
-     "title": "郭明錤：AI 晶片走私焦點轉向台灣，偏謹慎",
-     "summary": "立場中性偏謹慎：2026-12-21 討論美國官員就 AI 晶片走私與國安議題，將焦點轉向晶片製造地台灣的可能原因。X @mingchikuo 同步發文。",
-     "stance": "中性",
-     "source_url": "https://www.facebook.com/profile.php?id=61573992511738",
-     "outcome": "pending",
-     "outcome_note": "表態後未滿觀察期或尚無價格結果證據，待驗證。"
-    }
-   ],
-   "stats": {
-    "signals": 2,
-    "verified": 0,
-    "hit": 0,
-    "pending": 2
-   }
-  },
-  {
-   "date": "2026-12-16",
-   "evidence_level": "表態",
-   "id": "exp-jlaw-20261216",
-   "indicator": "positive",
-   "price_confirmation": "台股 12/22 跌 853 點、SOX 開盤跌近 6%，防守立場與價格一致。",
-   "source_name": "J Law Facebook",
-   "source_url": "",
-   "stance": "防守",
-   "summary": "最新實質看法維持防守：減少交易次數與部位、保護心理資本，等多重優勢匯聚的肥球再出手。",
-   "tags": [
-    "J Law",
-    "多重優勢",
-    "防守"
-   ],
-   "title": "J Law：熊市框架，少做小做、等肥球",
-   "who": "專職交易員，多重優勢（Multiple Edge）方法，本站 J Law 判斷站的校準對象。",
-   "why": "有公開訪談與長期可查證的判斷紀錄，本站每日追蹤其最新看法並與工具對照。",
-   "history": [
-    {
-     "date": "2026-12-16",
-     "title": "J Law：熊市框架，少做小做、等肥球",
-     "summary": "最新實質看法維持防守：減少交易次數與部位、保護心理資本，等多重優勢匯聚的肥球再出手。",
-     "stance": "防守",
-     "source_url": "",
-     "outcome": "pending",
-     "outcome_note": "表態後未滿觀察期或尚無價格結果證據，待驗證。"
-    }
-   ],
-   "stats": {
-    "signals": 1,
-    "verified": 0,
-    "hit": 0,
-    "pending": 1
-   }
-  },
-  {
-   "date": "2026-12-11",
-   "evidence_level": "表態",
-   "id": "exp-minervini-20261211",
-   "indicator": "positive",
-   "price_confirmation": "美股 FTD 已確認但半導體 12/22 開盤重挫，試單階曝險與市況相符。",
-   "source_name": "Mark Minervini 公開發文（本站追蹤）",
-   "source_url": "",
-   "stance": "防守",
-   "summary": "曝險約 25% 屬試單階；跟進日（FTD）確認只是允許小量試單，不等於全面進攻，仍以防守紀律為先。",
-   "tags": [
-    "Minervini",
-    "FTD",
-    "曝險",
-    "防守"
-   ],
-   "title": "Mark Minervini：約 25% 曝險，FTD 只是試單許可",
-   "who": "《超級績效》作者，美國投資錦標賽冠軍級交易者，SEPA 方法創始人。",
-   "why": "有真錢比賽紀錄與數十年公開績效，本站 FTD 站每日追蹤其看法並回測對照。",
-   "history": [
-    {
-     "date": "2026-12-11",
-     "title": "Mark Minervini：約 25% 曝險，FTD 只是試單許可",
-     "summary": "曝險約 25% 屬試單階；跟進日（FTD）確認只是允許小量試單，不等於全面進攻，仍以防守紀律為先。",
-     "stance": "防守",
-     "source_url": "",
-     "outcome": "pending",
-     "outcome_note": "表態後未滿觀察期或尚無價格結果證據，待驗證。"
-    }
-   ],
-   "stats": {
-    "signals": 1,
-    "verified": 0,
-    "hit": 0,
-    "pending": 1
-   }
+   "why": "蘋果供應鏈知名分析師，供應鏈情報常被國際媒體引用；預測有時會修正，適合當情報源事後驗證，不適合當買賣依據。無賣課、無喊單、無群組招募。"
   },
   {
    "date": "2026-12-22",
    "evidence_level": "表態",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "outcome": "pending",
+     "outcome_note": "表態後未滿觀察期或尚無價格結果證據，待驗證。",
+     "source_url": "https://x.com/realDonaldTrump",
+     "stance": "偏空",
+     "summary": "投資人看川普的 X，是因為關稅、晶片管制與人事消息常先從那裡出來。本站只摘要加原文連結、不轉貼全文；表態先看政策是否落地，再看市場認不認同。",
+     "title": "川普 X：政策訊號源，不是交易高手"
+    }
+   ],
    "id": "exp-trump-x-note",
    "indicator": "positive",
    "price_confirmation": "目前政策面偏空：晶片管制法案待川普簽署，市場已先反應下跌。",
    "source_name": "川普 X（追蹤原則說明卡）",
    "source_url": "https://x.com/realDonaldTrump",
    "stance": "偏空",
+   "stats": {
+    "hit": 0,
+    "pending": 1,
+    "signals": 1,
+    "verified": 0
+   },
    "summary": "投資人看川普的 X，是因為關稅、晶片管制與人事消息常先從那裡出來。本站只摘要加原文連結、不轉貼全文；表態先看政策是否落地，再看市場認不認同。",
    "tags": [
     "川普",
@@ -410,142 +408,34 @@
    ],
    "title": "川普 X：政策訊號源，不是交易高手",
    "who": "美國總統，政策發布者；不是交易員，沒有交易績效可驗證。",
-   "why": "政策訊號源：他的貼文能提前數小時到數天透露關稅與管制方向，但表態與落地之間常有落差，須等官方文件確認。",
-   "history": [
-    {
-     "date": "2026-12-22",
-     "title": "川普 X：政策訊號源，不是交易高手",
-     "summary": "投資人看川普的 X，是因為關稅、晶片管制與人事消息常先從那裡出來。本站只摘要加原文連結、不轉貼全文；表態先看政策是否落地，再看市場認不認同。",
-     "stance": "偏空",
-     "source_url": "https://x.com/realDonaldTrump",
-     "outcome": "pending",
-     "outcome_note": "表態後未滿觀察期或尚無價格結果證據，待驗證。"
-    }
-   ],
-   "stats": {
-    "signals": 1,
-    "verified": 0,
-    "hit": 0,
-    "pending": 1
-   }
-  },
-  {
-   "date": "2026-12-21",
-   "evidence_level": "表態",
-   "id": "exp-li-zhenyu-20261221",
-   "indicator": "positive",
-   "price_confirmation": "與 J Law、Minervini 防守方向一致，待 ETF 資金流向驗證。",
-   "source_name": "Facebook「首席經濟學家の情勒中心」",
-   "source_url": "https://www.facebook.com/profile.php?id=61589343187385",
-   "stance": "防守",
-   "summary": "立場偏謹慎：2026-12-21 短評美國利率可能倒掛；2026-12-16 預測未來三個月台股 ETF 資金可能退潮、投信賣壓加大；2027 展望定調「貴的錢，慢的牛，被監管的黃仁勳」（財訊雙週刊署名）。",
-   "tags": [
-    "總經",
-    "利率",
-    "資金面"
-   ],
-   "title": "李鎮宇：貴的錢、慢的牛，ETF 資金可能退潮",
-   "who": "台新新光金控首席經濟學家，Facebook「首席經濟學家の情勒中心」（3.2 萬追蹤）。總經／機構級訊號源，不是交易員。",
-   "why": "金控首席經濟學家身分可查證，補利率與資金面判斷；無賣課、無喊單群組、無個股明牌。",
-   "history": [
-    {
-     "date": "2026-12-21",
-     "title": "李鎮宇：貴的錢、慢的牛，ETF 資金可能退潮",
-     "summary": "立場偏謹慎：2026-12-21 短評美國利率可能倒掛；2026-12-16 預測未來三個月台股 ETF 資金可能退潮、投信賣壓加大；2027 展望定調「貴的錢，慢的牛，被監管的黃仁勳」（財訊雙週刊署名）。",
-     "stance": "防守",
-     "source_url": "https://www.facebook.com/profile.php?id=61589343187385",
-     "outcome": "pending",
-     "outcome_note": "表態後未滿觀察期或尚無價格結果證據，待驗證。"
-    }
-   ],
-   "stats": {
-    "signals": 1,
-    "verified": 0,
-    "hit": 0,
-    "pending": 1
-   }
-  },
-  {
-   "date": "2026-11-23",
-   "evidence_level": "表態",
-   "id": "exp-cheng-zhenghua-20261123",
-   "indicator": "positive",
-   "price_confirmation": "11/23 後台股再跌，試水溫是否成立待價格驗證。",
-   "source_name": "Facebook「程正樺（艦長 J）」",
-   "source_url": "https://www.facebook.com/cheng.hua.cheng.2025",
-   "stance": "中性",
-   "summary": "立場中性偏防守、試水溫：2026-11-23「艦長J快訊 重要的是賠伴」指 AI 修正快又急、活著是操作第一準則；跌深是最大利多、籌碼乾淨（HF 持股低水位、融資大減），控制部位與槓桿可試水溫，觀察轉折訊號。本站只摘要立場、不轉貼明牌。",
-   "tags": [
-    "操盤手",
-    "半導體",
-    "台股"
-   ],
-   "title": "程正樺（艦長 J）：活著是第一準則，跌深可試水溫",
-   "who": "美林、瑞銀 10 年外資半導體分析師，亞太區半導體首席，2010《亞元雜誌》亞太最佳半導體分析師第一名；2014 離開外資創立騰旭投資任投資長，自己操盤。Facebook 已驗證帳號 1.2 萬追蹤。",
-   "why": "真操盤手／台股半導體專長，補本地視角；明說不收會員、不招群組、演講免費，並警告冒名詐騙。貼文有具名個股與配置觀點，本站只摘要立場、不轉貼明牌。",
-   "history": [
-    {
-     "date": "2026-11-23",
-     "title": "程正樺（艦長 J）：活著是第一準則，跌深可試水溫",
-     "summary": "立場中性偏防守、試水溫：2026-11-23「艦長J快訊 重要的是賠伴」指 AI 修正快又急、活著是操作第一準則；跌深是最大利多、籌碼乾淨（HF 持股低水位、融資大減），控制部位與槓桿可試水溫，觀察轉折訊號。本站只摘要立場、不轉貼明牌。",
-     "stance": "中性",
-     "source_url": "https://www.facebook.com/cheng.hua.cheng.2025",
-     "outcome": "pending",
-     "outcome_note": "表態後未滿觀察期或尚無價格結果證據，待驗證。"
-    }
-   ],
-   "stats": {
-    "signals": 1,
-    "verified": 0,
-    "hit": 0,
-    "pending": 1
-   }
-  },
-  {
-   "date": "2026-12-15",
-   "evidence_level": "表態",
-   "id": "exp-shen-wanjun-20261215",
-   "indicator": "positive",
-   "price_confirmation": "ABF 族群 12/22 同步大跌，漲價循環尾聲說法待驗證。",
-   "source_name": "Facebook「萬鈞法人視野 WJ Capital Perspective」",
-   "source_url": "https://www.facebook.com/profile.php?id=61578106860333",
-   "stance": "防守",
-   "summary": "立場防守：2026-12-15 鏡週刊報導其今年靠記憶體／CCL／ABF 漲價股報酬約 160%（據報導數字）、6 月已減碼；明年完全不看好漲價股，理由是供給增加、缺料改善後失去動能，轉看 AI 應用與新技術。漲價四階段：獲利成長→評價調高→法人加碼→外資看多。",
-   "tags": [
-    "法人",
-    "漲價循環",
-    "產業分析"
-   ],
-   "title": "沈萬鈞：明年不看好漲價股，6 月已減碼",
-   "who": "台積電工程師出身，18 年法人操盤、18 座台灣基金金鑽獎、國際財資雜誌 2018 亞洲最佳基金經理人，管過 300 億台幣基金；2023 年離開基金圈自己操盤（鈞弘資本執行長）。Facebook 已驗證帳號 6.8 萬追蹤。",
-   "why": "漲價循環專家，親自拜訪公司掌握供需，產業觀點值得對照族群分頁；但有產業交流社群與講堂／私享會宣傳，商業導流成分較高，本站引用只取產業觀點。",
-   "history": [
-    {
-     "date": "2026-12-15",
-     "title": "沈萬鈞：明年不看好漲價股，6 月已減碼",
-     "summary": "立場防守：2026-12-15 鏡週刊報導其今年靠記憶體／CCL／ABF 漲價股報酬約 160%（據報導數字）、6 月已減碼；明年完全不看好漲價股，理由是供給增加、缺料改善後失去動能，轉看 AI 應用與新技術。漲價四階段：獲利成長→評價調高→法人加碼→外資看多。",
-     "stance": "防守",
-     "source_url": "https://www.facebook.com/profile.php?id=61578106860333",
-     "outcome": "pending",
-     "outcome_note": "表態後未滿觀察期或尚無價格結果證據，待驗證。"
-    }
-   ],
-   "stats": {
-    "signals": 1,
-    "verified": 0,
-    "hit": 0,
-    "pending": 1
-   }
+   "why": "政策訊號源：他的貼文能提前數小時到數天透露關稅與管制方向，但表態與落地之間常有落差，須等官方文件確認。"
   },
   {
    "date": "2026-12-22",
    "evidence_level": "表態",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "outcome": "pending",
+     "outcome_note": "表態後未滿觀察期或尚無價格結果證據，待驗證。",
+     "source_url": "https://www.facebook.com/dextermchang",
+     "stance": "中性",
+     "summary": "立場中性偏謹慎，財報派不喊方向：2026-12-22 談美國限制 AI 算力外流的政策動向與對雲端服務商、輝達客戶的影響；2026-12-18 指台灣光通訊股上漲背後全球雷射晶片供應仍有明顯缺口；2026-12-17 談輝達由賣晶片轉為協助客戶籌資，提醒留意台灣供應鏈影響。",
+     "title": "張明輝：財報驗證層，拆 AI 算力外流與供應鏈數字"
+    }
+   ],
    "id": "exp-chang-minghui-20261222",
    "indicator": "positive",
    "price_confirmation": "財報派觀點不直接對應價格，待財報數字驗證。",
    "source_name": "Facebook「大會計師 張明輝」",
    "source_url": "https://www.facebook.com/dextermchang",
    "stance": "中性",
+   "stats": {
+    "hit": 0,
+    "pending": 1,
+    "signals": 1,
+    "verified": 0
+   },
    "summary": "立場中性偏謹慎，財報派不喊方向：2026-12-22 談美國限制 AI 算力外流的政策動向與對雲端服務商、輝達客戶的影響；2026-12-18 指台灣光通訊股上漲背後全球雷射晶片供應仍有明顯缺口；2026-12-17 談輝達由賣晶片轉為協助客戶籌資，提醒留意台灣供應鏈影響。",
    "tags": [
     "財報",
@@ -554,70 +444,116 @@
    ],
    "title": "張明輝：財報驗證層，拆 AI 算力外流與供應鏈數字",
    "who": "前資誠聯合會計師事務所所長，30 年上市櫃財報簽證經驗，輔導數十家企業上市上櫃，三本財報解讀著作。Facebook 5.7 萬追蹤。",
-   "why": "財報驗證層：產業催化劑講得再好，財報數字跟不跟得上由他拆；有 AI 產業鏈財報課程與書籍推廣，商業成分已標明，但明說不加 Line 群、不推薦股票，並提醒防詐騙。",
-   "history": [
-    {
-     "date": "2026-12-22",
-     "title": "張明輝：財報驗證層，拆 AI 算力外流與供應鏈數字",
-     "summary": "立場中性偏謹慎，財報派不喊方向：2026-12-22 談美國限制 AI 算力外流的政策動向與對雲端服務商、輝達客戶的影響；2026-12-18 指台灣光通訊股上漲背後全球雷射晶片供應仍有明顯缺口；2026-12-17 談輝達由賣晶片轉為協助客戶籌資，提醒留意台灣供應鏈影響。",
-     "stance": "中性",
-     "source_url": "https://www.facebook.com/dextermchang",
-     "outcome": "pending",
-     "outcome_note": "表態後未滿觀察期或尚無價格結果證據，待驗證。"
-    }
-   ],
-   "stats": {
-    "signals": 1,
-    "verified": 0,
-    "hit": 0,
-    "pending": 1
-   }
+   "why": "財報驗證層：產業催化劑講得再好，財報數字跟不跟得上由他拆；有 AI 產業鏈財報課程與書籍推廣，商業成分已標明，但明說不加 Line 群、不推薦股票，並提醒防詐騙。"
   },
   {
-   "date": "2026-11-26",
+   "date": "2026-12-21",
    "evidence_level": "表態",
-   "id": "exp-ju-renjie-20261126",
-   "indicator": "positive",
-   "price_confirmation": "11 月示警後台股續跌，流動性風險說法待量能與廣度驗證。",
-   "source_name": "Facebook「巨人傑」",
-   "source_url": "https://www.facebook.com/bigmanJJJ",
-   "stance": "防守",
-   "summary": "立場防守偏空：2026-11-20 至 11-26 指台股流動性風險浮現，處置股、主動 ETF 與投信問題不解決市場難以支撐，櫃買量縮、跌停股成交量萎縮為證據；11/26 澄清放空傳聞，說明並非如傳聞所述操作。",
-   "tags": [
-    "台股",
-    "流動性",
-    "制度"
-   ],
-   "title": "巨人傑：流動性風險浮現，制度問題未解難支撐",
-   "who": "自稱小散戶，Facebook 10 萬追蹤，重視未來事件（數據公布、展覽、法說會、財報）。台股流動性與制度面視角。",
-   "why": "專看流動性與交易制度，高手區尚無人專看此層；無賣課無喊單無群組，內容為市場觀點與制度批評。",
    "history": [
     {
-     "date": "2026-11-26",
-     "title": "巨人傑：流動性風險浮現，制度問題未解難支撐",
-     "summary": "立場防守偏空：2026-11-20 至 11-26 指台股流動性風險浮現，處置股、主動 ETF 與投信問題不解決市場難以支撐，櫃買量縮、跌停股成交量萎縮為證據；11/26 澄清放空傳聞，說明並非如傳聞所述操作。",
-     "stance": "防守",
-     "source_url": "https://www.facebook.com/bigmanJJJ",
+     "date": "2026-12-21",
      "outcome": "pending",
-     "outcome_note": "表態後未滿觀察期或尚無價格結果證據，待驗證。"
+     "outcome_note": "表態後未滿觀察期或尚無價格結果證據，待驗證。",
+     "source_url": "https://www.facebook.com/profile.php?id=61589343187385",
+     "stance": "防守",
+     "summary": "立場偏謹慎：2026-12-21 短評美國利率可能倒掛；2026-12-16 預測未來三個月台股 ETF 資金可能退潮、投信賣壓加大；2027 展望定調「貴的錢，慢的牛，被監管的黃仁勳」（財訊雙週刊署名）。",
+     "title": "李鎮宇：貴的錢、慢的牛，ETF 資金可能退潮"
     }
    ],
+   "id": "exp-li-zhenyu-20261221",
+   "indicator": "positive",
+   "price_confirmation": "與 J Law、Minervini 防守方向一致，待 ETF 資金流向驗證。",
+   "source_name": "Facebook「首席經濟學家の情勒中心」",
+   "source_url": "https://www.facebook.com/profile.php?id=61589343187385",
+   "stance": "防守",
    "stats": {
-    "signals": 1,
-    "verified": 0,
     "hit": 0,
-    "pending": 1
-   }
+    "pending": 1,
+    "signals": 1,
+    "verified": 0
+   },
+   "summary": "立場偏謹慎：2026-12-21 短評美國利率可能倒掛；2026-12-16 預測未來三個月台股 ETF 資金可能退潮、投信賣壓加大；2027 展望定調「貴的錢，慢的牛，被監管的黃仁勳」（財訊雙週刊署名）。",
+   "tags": [
+    "總經",
+    "利率",
+    "資金面"
+   ],
+   "title": "李鎮宇：貴的錢、慢的牛，ETF 資金可能退潮",
+   "who": "台新新光金控首席經濟學家，Facebook「首席經濟學家の情勒中心」（3.2 萬追蹤）。總經／機構級訊號源，不是交易員。",
+   "why": "金控首席經濟學家身分可查證，補利率與資金面判斷；無賣課、無喊單群組、無個股明牌。"
   },
   {
    "date": "2026-12-18",
    "evidence_level": "表態",
+   "history": [
+    {
+     "date": "2026-12-18",
+     "outcome": "pending",
+     "outcome_note": "表態後未滿觀察期或尚無價格結果證據，待驗證。",
+     "source_url": "https://www.tradingview.com/news/seekingalpha:63be4e9be094b:0-thursday-s-rally-was-not-a-follow-through-day-as-volume-was-lower-in-the-exchanges-analyst/",
+     "stance": "防守",
+     "summary": "立場防守延續：2026-12-18晨間筆記（公開摘要）指前一日反彈雖大，但紐約與那斯達克成交量都降低，不構成跟進日（FTD）；距低點已18天，長於200日均線下方成功FTD的歷史中位數10天。標普500僅25%個股同時站上50日與200日均線，廣度仍弱，殖利率上升、漲幅多來自跌深股，市況脆弱。結論：等合法FTD、避免沉重出貨、優質股突破站穩，積極曝險只能跟在持股出現牽引力之後。",
+     "title": "Mark Minervini：反彈量縮不算跟進日，積極曝險要等持股先有牽引力"
+    },
+    {
+     "date": "2026-12-11",
+     "outcome": "pending",
+     "outcome_note": "表態後未滿觀察期或尚無價格結果證據，待驗證。",
+     "source_url": "",
+     "stance": "防守",
+     "summary": "曝險約 25% 屬試單階；跟進日（FTD）確認只是允許小量試單，不等於全面進攻，仍以防守紀律為先。",
+     "title": "Mark Minervini：約 25% 曝險，FTD 只是試單許可"
+    }
+   ],
+   "id": "exp-minervini-20261211",
+   "indicator": "positive",
+   "price_confirmation": "其後美股半導體12/24逆勢跌0.90%、台股12/23跌1,396點，防守與價格一致；FTD是否成立待後續量價驗證。",
+   "source_name": "Mark Minervini晨間筆記公開摘要（Seeking Alpha／TradingView）",
+   "source_url": "https://www.tradingview.com/news/seekingalpha:63be4e9be094b:0-thursday-s-rally-was-not-a-follow-through-day-as-volume-was-lower-in-the-exchanges-analyst/",
+   "stance": "防守",
+   "stats": {
+    "hit": 0,
+    "pending": 2,
+    "signals": 2,
+    "verified": 0
+   },
+   "summary": "立場防守延續：2026-12-18晨間筆記（公開摘要）指前一日反彈雖大，但紐約與那斯達克成交量都降低，不構成跟進日（FTD）；距低點已18天，長於200日均線下方成功FTD的歷史中位數10天。標普500僅25%個股同時站上50日與200日均線，廣度仍弱，殖利率上升、漲幅多來自跌深股，市況脆弱。結論：等合法FTD、避免沉重出貨、優質股突破站穩，積極曝險只能跟在持股出現牽引力之後。",
+   "tags": [
+    "Minervini",
+    "FTD",
+    "曝險",
+    "防守"
+   ],
+   "title": "Mark Minervini：反彈量縮不算跟進日，積極曝險要等持股先有牽引力",
+   "who": "《超級績效》作者，美國投資錦標賽冠軍級交易者，SEPA 方法創始人。",
+   "why": "有真錢比賽紀錄與數十年公開績效，本站 FTD 站每日追蹤其看法並回測對照。"
+  },
+  {
+   "date": "2026-12-18",
+   "evidence_level": "表態",
+   "history": [
+    {
+     "date": "2026-12-18",
+     "outcome": "pending",
+     "outcome_note": "表態後未滿觀察期或尚無價格結果證據，待驗證。",
+     "source_url": "https://x.com/martinlukkt",
+     "stance": "防守",
+     "summary": "立場防守：2026-12-18 表示自己與另一位交易者都持有現金、錯過前一天反彈，不追價；2026-11-21 只貼「貪婪」一詞警示市場情緒。與 J Law、米奈爾維尼同派，現在也同一邊。",
+     "title": "Martin Luk：抱現金不追反彈，警示貪婪情緒"
+    }
+   ],
    "id": "exp-martin-luk-20261218",
    "indicator": "positive",
    "price_confirmation": "12/18 抱現金後美股半導體續跌、台股 12/23 跌逾千點，防守立場與價格一致，待觀察期驗證。",
    "source_name": "X「Martin Luk @martinlukkt」",
    "source_url": "https://x.com/martinlukkt",
    "stance": "防守",
+   "stats": {
+    "hit": 0,
+    "pending": 1,
+    "signals": 1,
+    "verified": 0
+   },
    "summary": "立場防守：2026-12-18 表示自己與另一位交易者都持有現金、錯過前一天反彈，不追價；2026-11-21 只貼「貪婪」一詞警示市場情緒。與 J Law、米奈爾維尼同派，現在也同一邊。",
    "tags": [
     "Martin Luk",
@@ -627,31 +563,165 @@
    ],
    "title": "Martin Luk：抱現金不追反彈，警示貪婪情緒",
    "who": "香港交易者，X 5.4 萬追蹤，簡介明寫無付費訂閱或服務，只推 YouTube 直播；自述 2025 年美國投資錦標賽 +969%（自述，未獨立驗證）。米奈爾維尼派，真錢交易者。",
-   "why": "紀律停損派：低勝率約 22%、嚴格停損、贏大輸小，與 J Law／Minervini 同派，補真錢交易者的曝險節奏對照；不賣課、不喊單、無群組招募。",
+   "why": "紀律停損派：低勝率約 22%、嚴格停損、贏大輸小，與 J Law／Minervini 同派，補真錢交易者的曝險節奏對照；不賣課、不喊單、無群組招募。"
+  },
+  {
+   "date": "2026-12-16",
+   "evidence_level": "表態",
    "history": [
     {
-     "date": "2026-12-18",
-     "title": "Martin Luk：抱現金不追反彈，警示貪婪情緒",
-     "summary": "立場防守：2026-12-18 表示自己與另一位交易者都持有現金、錯過前一天反彈，不追價；2026-11-21 只貼「貪婪」一詞警示市場情緒。與 J Law、米奈爾維尼同派，現在也同一邊。",
-     "stance": "防守",
-     "source_url": "https://x.com/martinlukkt",
+     "date": "2026-12-16",
      "outcome": "pending",
-     "outcome_note": "表態後未滿觀察期或尚無價格結果證據，待驗證。"
+     "outcome_note": "表態後未滿觀察期或尚無價格結果證據，待驗證。",
+     "source_url": "",
+     "stance": "防守",
+     "summary": "最新實質看法維持防守：減少交易次數與部位、保護心理資本，等多重優勢匯聚的肥球再出手。",
+     "title": "J Law：熊市框架，少做小做、等肥球"
     }
    ],
+   "id": "exp-jlaw-20261216",
+   "indicator": "positive",
+   "price_confirmation": "台股 12/22 跌 853 點、SOX 開盤跌近 6%，防守立場與價格一致。",
+   "source_name": "J Law Facebook",
+   "source_url": "",
+   "stance": "防守",
    "stats": {
-    "signals": 1,
-    "verified": 0,
     "hit": 0,
-    "pending": 1
-   }
+    "pending": 1,
+    "signals": 1,
+    "verified": 0
+   },
+   "summary": "最新實質看法維持防守：減少交易次數與部位、保護心理資本，等多重優勢匯聚的肥球再出手。",
+   "tags": [
+    "J Law",
+    "多重優勢",
+    "防守"
+   ],
+   "title": "J Law：熊市框架，少做小做、等肥球",
+   "who": "專職交易員，多重優勢（Multiple Edge）方法，本站 J Law 判斷站的校準對象。",
+   "why": "有公開訪談與長期可查證的判斷紀錄，本站每日追蹤其最新看法並與工具對照。"
+  },
+  {
+   "date": "2026-11-26",
+   "evidence_level": "表態",
+   "history": [
+    {
+     "date": "2026-11-26",
+     "outcome": "pending",
+     "outcome_note": "表態後未滿觀察期或尚無價格結果證據，待驗證。",
+     "source_url": "https://www.facebook.com/bigmanJJJ",
+     "stance": "防守",
+     "summary": "立場防守偏空：2026-11-20 至 11-26 指台股流動性風險浮現，處置股、主動 ETF 與投信問題不解決市場難以支撐，櫃買量縮、跌停股成交量萎縮為證據；11/26 澄清放空傳聞，說明並非如傳聞所述操作。",
+     "title": "巨人傑：流動性風險浮現，制度問題未解難支撐"
+    }
+   ],
+   "id": "exp-ju-renjie-20261126",
+   "indicator": "positive",
+   "price_confirmation": "11 月示警後台股續跌，流動性風險說法待量能與廣度驗證。",
+   "source_name": "Facebook「巨人傑」",
+   "source_url": "https://www.facebook.com/bigmanJJJ",
+   "stance": "防守",
+   "stats": {
+    "hit": 0,
+    "pending": 1,
+    "signals": 1,
+    "verified": 0
+   },
+   "summary": "立場防守偏空：2026-11-20 至 11-26 指台股流動性風險浮現，處置股、主動 ETF 與投信問題不解決市場難以支撐，櫃買量縮、跌停股成交量萎縮為證據；11/26 澄清放空傳聞，說明並非如傳聞所述操作。",
+   "tags": [
+    "台股",
+    "流動性",
+    "制度"
+   ],
+   "title": "巨人傑：流動性風險浮現，制度問題未解難支撐",
+   "who": "自稱小散戶，Facebook 10 萬追蹤，重視未來事件（數據公布、展覽、法說會、財報）。台股流動性與制度面視角。",
+   "why": "專看流動性與交易制度，高手區尚無人專看此層；無賣課無喊單無群組，內容為市場觀點與制度批評。"
+  },
+  {
+   "date": "2026-11-23",
+   "evidence_level": "表態",
+   "history": [
+    {
+     "date": "2026-11-23",
+     "outcome": "pending",
+     "outcome_note": "表態後未滿觀察期或尚無價格結果證據，待驗證。",
+     "source_url": "https://www.facebook.com/cheng.hua.cheng.2025",
+     "stance": "中性",
+     "summary": "立場中性偏防守、試水溫：2026-11-23「艦長J快訊 重要的是賠伴」指 AI 修正快又急、活著是操作第一準則；跌深是最大利多、籌碼乾淨（HF 持股低水位、融資大減），控制部位與槓桿可試水溫，觀察轉折訊號。本站只摘要立場、不轉貼明牌。",
+     "title": "程正樺（艦長 J）：活著是第一準則，跌深可試水溫"
+    }
+   ],
+   "id": "exp-cheng-zhenghua-20261123",
+   "indicator": "positive",
+   "price_confirmation": "11/23 後台股再跌，試水溫是否成立待價格驗證。",
+   "source_name": "Facebook「程正樺（艦長 J）」",
+   "source_url": "https://www.facebook.com/cheng.hua.cheng.2025",
+   "stance": "中性",
+   "stats": {
+    "hit": 0,
+    "pending": 1,
+    "signals": 1,
+    "verified": 0
+   },
+   "summary": "立場中性偏防守、試水溫：2026-11-23「艦長J快訊 重要的是賠伴」指 AI 修正快又急、活著是操作第一準則；跌深是最大利多、籌碼乾淨（HF 持股低水位、融資大減），控制部位與槓桿可試水溫，觀察轉折訊號。本站只摘要立場、不轉貼明牌。",
+   "tags": [
+    "操盤手",
+    "半導體",
+    "台股"
+   ],
+   "title": "程正樺（艦長 J）：活著是第一準則，跌深可試水溫",
+   "who": "美林、瑞銀 10 年外資半導體分析師，亞太區半導體首席，2010《亞元雜誌》亞太最佳半導體分析師第一名；2014 離開外資創立騰旭投資任投資長，自己操盤。Facebook 已驗證帳號 1.2 萬追蹤。",
+   "why": "真操盤手／台股半導體專長，補本地視角；明說不收會員、不招群組、演講免費，並警告冒名詐騙。貼文有具名個股與配置觀點，本站只摘要立場、不轉貼明牌。"
   }
  ],
- "experts_conclusion": "正向指標 15 位、反向指標 1 位（巴逆逆）。12/24–12/25 補查更新：陸行之 12/24 示警記憶體鎖價長約首現裂縫、2027 是關鍵，防守立場延續；巴逆逆最新仍是 12/24 減碼中華資安，已登記驗證。其餘高手 12/24–25 公開來源查無新訊息（登入牆可能漏，照舊標示），維持原卡。防守 7 位（J Law、米奈爾維尼、Martin Luk、李鎮宇、陸行之、沈萬鈞、巨人傑）立場未變。",
+ "experts_conclusion": "正向指標15位、反向指標1位（巴逆逆）。12/26自查新增：MimiVs James 12/26由偏空轉中性偏謹慎（標普雙腳反彈但週線趨勢未扭轉，元月看賣壓是否真消化）；沈萬鈞12/24防守延續、點名2027六大應用產業；米奈爾維尼補上12/18筆記（反彈量縮不算跟進日，防守延續）。其餘高手公開來源查無新實質訊息（Facebook／X／Threads登入牆可能漏，照舊標示），維持原卡。防守7位（J Law、米奈爾維尼、Martin Luk、李鎮宇、陸行之、沈萬鈞、巨人傑）立場未變。",
  "industry": [
+  {
+   "date": "2026-12-26",
+   "evidence_level": "研究機構報價（中）",
+   "history": [
+    {
+     "date": "2026-12-26",
+     "source_url": "https://www.ctee.com.tw/news/20261226700314-430502",
+     "stance": "偏空",
+     "summary": "集邦TrendForce最新現貨報告（工商時報2026-12-26報導）：12月下旬部分DRAM供應商因年底結算與庫存去化調降報價，買方認為還有下修空間不急進場；DDR5 2Gx8顆粒12月初至22日累計跌16%，DDR4 1Gx8一週跌3.12%至38.56美元。NAND恐慌拋售後初步尋底，512Gb TLC晶圓本週均價9.236美元、仍週跌1.48%，成交冷清。白話：一般記憶體現貨還在跌、還沒確認落底，與HBM吃緊分開看。",
+     "title": "記憶體：DDR5現貨12月跌16%，DRAM賣壓擴大、NAND初步尋底"
+    },
+    {
+     "date": "2026-12-24",
+     "source_url": "",
+     "stance": "偏空",
+     "summary": "集邦 2026-12-23 報告：2027 年第 1 季 DRAM 合約價仍漲但漲幅明顯收斂；NAND Flash 除企業級 SSD 持平外全面轉跌。AI 長期需求敘事未變，但記憶體漲價動能先降溫，短線不宜用標題追記憶體股。",
+     "title": "記憶體：DRAM 漲幅收斂、NAND 轉跌，價格動能轉弱"
+    }
+   ],
+   "id": "ind-memory-20261224",
+   "price_confirmation": "待驗證：現貨價數據至12/22，12/25台美股休市，記憶體族群股價與合約價是否跟跌待12/28後驗證。",
+   "source_name": "集邦科技TrendForce現貨價格趨勢報告（工商時報2026-12-26報導）",
+   "source_url": "https://www.ctee.com.tw/news/20261226700314-430502",
+   "stance": "偏空",
+   "summary": "集邦TrendForce最新現貨報告（工商時報2026-12-26報導）：12月下旬部分DRAM供應商因年底結算與庫存去化調降報價，買方認為還有下修空間不急進場；DDR5 2Gx8顆粒12月初至22日累計跌16%，DDR4 1Gx8一週跌3.12%至38.56美元。NAND恐慌拋售後初步尋底，512Gb TLC晶圓本週均價9.236美元、仍週跌1.48%，成交冷清。白話：一般記憶體現貨還在跌、還沒確認落底，與HBM吃緊分開看。",
+   "tags": [
+    "記憶體",
+    "DRAM",
+    "NAND",
+    "集邦",
+    "漲價循環"
+   ],
+   "title": "記憶體：DDR5現貨12月跌16%，DRAM賣壓擴大、NAND初步尋底"
+  },
   {
    "date": "2026-12-25",
    "evidence_level": "研究機構預估（中）",
+   "history": [
+    {
+     "date": "2026-12-25",
+     "source_url": "https://news.tvbs.com.tw/money/4070555",
+     "stance": "偏多",
+     "summary": "集邦預估 2027 年 HBM 營收市佔三星 40% 重返第一、SK海力士 32%、美光 23%；HBM 供給 2027 仍吃緊、價格有撐，與一般 DRAM／NAND 轉保守分開看。",
+     "title": "HBM：2027 市佔三星 40% 重返第一，供給仍吃緊"
+    }
+   ],
    "id": "ind-hbm-20261225",
    "price_confirmation": "待驗證：HBM 供給吃緊與價格有撐是 2027 年預估，待三星、SK海力士、美光訂單與合約價後續驗證；與一般 DRAM／NAND 轉保守分開看。",
    "source_name": "集邦科技 TrendForce 研究（TVBS 2026-12-25 報導）",
@@ -665,47 +735,61 @@
     "三星",
     "SK海力士"
    ],
-   "title": "HBM：2027 市佔三星 40% 重返第一，供給仍吃緊",
+   "title": "HBM：2027 市佔三星 40% 重返第一，供給仍吃緊"
+  },
+  {
+   "date": "2026-12-25",
+   "evidence_level": "硬證據",
    "history": [
     {
      "date": "2026-12-25",
-     "title": "HBM：2027 市佔三星 40% 重返第一，供給仍吃緊",
-     "summary": "集邦預估 2027 年 HBM 營收市佔三星 40% 重返第一、SK海力士 32%、美光 23%；HBM 供給 2027 仍吃緊、價格有撐，與一般 DRAM／NAND 轉保守分開看。",
-     "stance": "偏多",
-     "source_url": "https://news.tvbs.com.tw/money/4070555"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-24",
-   "evidence_level": "研究機構報價（中）",
-   "id": "ind-memory-20261224",
-   "price_confirmation": "待驗證：記憶體價格動能轉弱與陸行之（毛利率近峰值）、沈萬鈞（明年不看好漲價股）防守判斷一致，待族群股價與合約價後續驗證。",
-   "source_name": "集邦科技 TrendForce 2026-12-23 報告",
-   "source_url": "",
-   "stance": "偏空",
-   "summary": "集邦 2026-12-23 報告：2027 年第 1 季 DRAM 合約價仍漲但漲幅明顯收斂；NAND Flash 除企業級 SSD 持平外全面轉跌。AI 長期需求敘事未變，但記憶體漲價動能先降溫，短線不宜用標題追記憶體股。",
-   "tags": [
-    "記憶體",
-    "DRAM",
-    "NAND",
-    "集邦",
-    "漲價循環"
-   ],
-   "title": "記憶體：DRAM 漲幅收斂、NAND 轉跌，價格動能轉弱",
-   "history": [
+     "source_url": "https://www.cna.com.tw/news/acn/202612250151.aspx",
+     "stance": "偏空",
+     "summary": "川普2026-12-24表態將簽署國會通過的出口管制現代化法案（整合AI監督、MATCH與晶片安全三案），稱諸多執行細節由總統決定、美中關係良好；中國外交部12/25以五個「嚴重」回應，敦促不得推動法案落地生效實施，否則必將堅決反制。中美貿易休戰已延長至2027/7/10，但晶片管制不在協議內。白話：簽署方向已定，真正衝擊看執行細節與中國反制是否落地。",
+     "title": "半導體管制：川普表態將簽晶片法案，中國警告必將反制"
+    },
     {
      "date": "2026-12-24",
-     "title": "記憶體：DRAM 漲幅收斂、NAND 轉跌，價格動能轉弱",
-     "summary": "集邦 2026-12-23 報告：2027 年第 1 季 DRAM 合約價仍漲但漲幅明顯收斂；NAND Flash 除企業級 SSD 持平外全面轉跌。AI 長期需求敘事未變，但記憶體漲價動能先降溫，短線不宜用標題追記憶體股。",
+     "source_url": "",
      "stance": "偏空",
-     "source_url": ""
+     "summary": "中美同意將《中美吉隆坡經貿磋商聯合安排》由 2027/1/10 延長至 2027/7/10（美方貝森特 12/23 宣布、中國商務部 12/24 確認），關稅不確定性延後半年；但先進晶片出口管制不在協議內，《2026年出口管制現代化法案》眾院 331 比 0 通過後仍待川普簽署，川普稱法案恐引爆貿易戰、傾向只保護頂尖晶片，簽或口袋否決最晚 1/4 見分曉。",
+     "title": "半導體管制：中美休戰延至 2027/7/10，晶片法案仍待簽署"
+    },
+    {
+     "date": "2026-12-22",
+     "source_url": "",
+     "stance": "偏空",
+     "summary": "美國《2026年出口管制現代化法案》眾院 331 比 0 通過、待川普簽署，涵蓋晶片、通用算力與 AI 研發；中國商務部警告反制，半導體協會呼籲反制後聲明下架，反制尚未落地。",
+     "title": "半導體管制：美國出口管制法案眾院 331 比 0 通過"
     }
-   ]
+   ],
+   "id": "ind-chip-control-20261222",
+   "price_confirmation": "費半12/24逆勢跌0.90%、台指期夜盤跌299點，市場先交易管制風險；法案執行細節與反制未落地，待12/28開盤驗證。",
+   "source_name": "中央社2026-12-25（川普表態與中國外交部回應）",
+   "source_url": "https://www.cna.com.tw/news/acn/202612250151.aspx",
+   "stance": "偏空",
+   "summary": "川普2026-12-24表態將簽署國會通過的出口管制現代化法案（整合AI監督、MATCH與晶片安全三案），稱諸多執行細節由總統決定、美中關係良好；中國外交部12/25以五個「嚴重」回應，敦促不得推動法案落地生效實施，否則必將堅決反制。中美貿易休戰已延長至2027/7/10，但晶片管制不在協議內。白話：簽署方向已定，真正衝擊看執行細節與中國反制是否落地。",
+   "tags": [
+    "半導體",
+    "出口管制",
+    "SOX",
+    "輝達",
+    "台積電"
+   ],
+   "title": "半導體管制：川普表態將簽晶片法案，中國警告必將反制"
   },
   {
    "date": "2026-12-24",
    "evidence_level": "單一來源，待佐證",
+   "history": [
+    {
+     "date": "2026-12-24",
+     "source_url": "",
+     "stance": "中性",
+     "summary": "三星電機半導體玻璃基板通過博通成品封裝階段初步可靠性評估，封裝含 AI 晶片與被動元件、由台積電負責封裝與測試，稱業界首家在此階段通過主要客戶評估；量產目標已延至 2028 年。單一來源，待佐證。",
+     "title": "玻璃基板：三星電機通過博通初步評估，量產延至 2028"
+    }
+   ],
    "id": "ind-glass-substrate-20261224",
    "price_confirmation": "待驗證：長線題材、短線無業績，量產延至 2028 年，不構成近期催化劑。",
    "source_name": "金十轉述韓媒 TheElec（單一來源，待佐證）",
@@ -719,54 +803,47 @@
     "博通",
     "台積電"
    ],
-   "title": "玻璃基板：三星電機通過博通初步評估，量產延至 2028",
-   "history": [
-    {
-     "date": "2026-12-24",
-     "title": "玻璃基板：三星電機通過博通初步評估，量產延至 2028",
-     "summary": "三星電機半導體玻璃基板通過博通成品封裝階段初步可靠性評估，封裝含 AI 晶片與被動元件、由台積電負責封裝與測試，稱業界首家在此階段通過主要客戶評估；量產目標已延至 2028 年。單一來源，待佐證。",
-     "stance": "中性",
-     "source_url": ""
-    }
-   ]
+   "title": "玻璃基板：三星電機通過博通初步評估，量產延至 2028"
   },
   {
    "date": "2026-12-24",
-   "evidence_level": "硬證據",
-   "id": "ind-chip-control-20261222",
-   "price_confirmation": "台股 12/23 跌 1,396 點後 12/24 反彈 768.89 點站回 38,040，市場先交易休戰利多；法案結果未定，價格未確認管制風險解除。",
-   "source_name": "中國商務部、美財政部、金十交叉比對",
-   "source_url": "",
-   "stance": "偏空",
-   "summary": "中美同意將《中美吉隆坡經貿磋商聯合安排》由 2027/1/10 延長至 2027/7/10（美方貝森特 12/23 宣布、中國商務部 12/24 確認），關稅不確定性延後半年；但先進晶片出口管制不在協議內，《2026年出口管制現代化法案》眾院 331 比 0 通過後仍待川普簽署，川普稱法案恐引爆貿易戰、傾向只保護頂尖晶片，簽或口袋否決最晚 1/4 見分曉。",
-   "tags": [
-    "半導體",
-    "出口管制",
-    "SOX",
-    "輝達",
-    "台積電"
-   ],
-   "title": "半導體管制：中美休戰延至 2027/7/10，晶片法案仍待簽署",
+   "evidence_level": "產業調查預估（中）",
    "history": [
     {
      "date": "2026-12-24",
-     "title": "半導體管制：中美休戰延至 2027/7/10，晶片法案仍待簽署",
-     "summary": "中美同意將《中美吉隆坡經貿磋商聯合安排》由 2027/1/10 延長至 2027/7/10（美方貝森特 12/23 宣布、中國商務部 12/24 確認），關稅不確定性延後半年；但先進晶片出口管制不在協議內，《2026年出口管制現代化法案》眾院 331 比 0 通過後仍待川普簽署，川普稱法案恐引爆貿易戰、傾向只保護頂尖晶片，簽或口袋否決最晚 1/4 見分曉。",
-     "stance": "偏空",
-     "source_url": ""
-    },
-    {
-     "date": "2026-12-22",
-     "title": "半導體管制：美國出口管制法案眾院 331 比 0 通過",
-     "summary": "美國《2026年出口管制現代化法案》眾院 331 比 0 通過、待川普簽署，涵蓋晶片、通用算力與 AI 研發；中國商務部警告反制，半導體協會呼籲反制後聲明下架，反制尚未落地。",
-     "stance": "偏空",
-     "source_url": ""
+     "source_url": "https://www.cna.com.tw/news/afe/202612240064.aspx",
+     "stance": "偏多",
+     "summary": "TPCA與工研院調查：台灣PCB全年產值估1兆2,269億元、年增34.1%首破兆元，2027年估1兆5,715億元、年增28.1%，明年價格效應貢獻將高於出貨量，前提是雲端業者維持資本支出擴張。",
+     "title": "PCB：2026產值首破兆元，2027估1.57兆、漲價貢獻大於出貨"
     }
-   ]
+   ],
+   "id": "ind-pcb-20261224",
+   "price_confirmation": "待驗證：預估前提是雲端業者維持資本支出擴張；PCB族群12/24多數反彈，產值預估能否兌現待訂單與報價驗證。",
+   "source_name": "台灣電路板協會TPCA與工研院產科國際所ISTI調查（中央社2026-12-24報導）",
+   "source_url": "https://www.cna.com.tw/news/afe/202612240064.aspx",
+   "stance": "偏多",
+   "summary": "TPCA與工研院2026-12-24發布調查：台灣PCB海內外產值第3季3,419億元、年增40.4%，全年估1兆2,269億元、年增34.1%，首度破兆元；2027年估1兆5,715億元、年增28.1%。AI伺服器、高速網通與記憶體需求帶動高階載板、HLC、HDI，高階材料缺口難解、部分產品改按季議價，明年價格效應對產值貢獻將高於出貨量。前提是雲端業者維持資本支出擴張。",
+   "tags": [
+    "PCB",
+    "載板",
+    "HDI",
+    "AI伺服器",
+    "TPCA"
+   ],
+   "title": "PCB：2026產值首破兆元，2027估1.57兆、漲價貢獻大於出貨"
   },
   {
    "date": "2026-12-22",
    "evidence_level": "硬證據",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "source_url": "",
+     "stance": "偏多",
+     "summary": "Ibiden 執行長受彭博專訪表示，現有與規劃產能幾乎全數被預訂，新客戶最快 2035 年；4 座新廠投資 2 兆日圓，2030 年產能翻倍、需求估成長至約 3.5 倍，客戶已付預付款鎖產能。",
+     "title": "AI 載板：Ibiden 產能預訂至 2035 年"
+    }
+   ],
    "id": "ind-abf-20261222",
    "price_confirmation": "未確認：欣興 12/22 跌停 586 元、景碩 -8.70%、南電 -4.82%、台光電 -8.99%，ABF 族群同步被賣；欣興 3,000 張庫藏股已買完（均價 585.73 元），護盤買盤結束。",
    "source_name": "彭博專訪（Ibiden 執行長河島浩二）",
@@ -781,20 +858,20 @@
     "景碩",
     "南電"
    ],
-   "title": "AI 載板：Ibiden 產能預訂至 2035 年",
-   "history": [
-    {
-     "date": "2026-12-22",
-     "title": "AI 載板：Ibiden 產能預訂至 2035 年",
-     "summary": "Ibiden 執行長受彭博專訪表示，現有與規劃產能幾乎全數被預訂，新客戶最快 2035 年；4 座新廠投資 2 兆日圓，2030 年產能翻倍、需求估成長至約 3.5 倍，客戶已付預付款鎖產能。",
-     "stance": "偏多",
-     "source_url": ""
-    }
-   ]
+   "title": "AI 載板：Ibiden 產能預訂至 2035 年"
   },
   {
    "date": "2026-12-22",
    "evidence_level": "硬證據",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "source_url": "",
+     "stance": "偏多",
+     "summary": "金管會推動網銀 OTP 於 2027 年第 1 季底前退場，金融業年底前完成 14 項資安自評，資安列 2027 年金檢重點，並關注 AI 代理資安與後量子密碼（PQC）。",
+     "title": "資安：OTP 退場與金檢重點，政策催化劑明確"
+    }
+   ],
    "id": "ind-cyber-20261222",
    "price_confirmation": "已確認但過熱：資訊服務族群 RS60 第 1、廣度 82%，資通距 20 日均線 +22.9% 標過熱勿追；領漲股營收年增僅 1.8%，價格跑在基本面前面。",
    "source_name": "金管會政策（本站整理）",
@@ -808,19 +885,10 @@
     "PQC",
     "金檢"
    ],
-   "title": "資安：OTP 退場與金檢重點，政策催化劑明確",
-   "history": [
-    {
-     "date": "2026-12-22",
-     "title": "資安：OTP 退場與金檢重點，政策催化劑明確",
-     "summary": "金管會推動網銀 OTP 於 2027 年第 1 季底前退場，金融業年底前完成 14 項資安自評，資安列 2027 年金檢重點，並關注 AI 代理資安與後量子密碼（PQC）。",
-     "stance": "偏多",
-     "source_url": ""
-    }
-   ]
+   "title": "資安：OTP 退場與金檢重點，政策催化劑明確"
   }
  ],
- "industry_conclusion": "12/25 新增 HBM 2027 市佔預估（集邦：三星 40% 重返第一、供給仍吃緊），與 12/24 記憶體價格動能轉弱（DRAM 漲幅收斂、NAND 轉跌）分開看：HBM 吃緊、一般記憶體降溫。中美休戰延至 2027/7/10，晶片管制法案川普表態將簽、中國揚言反制，實施仍有緩衝期。",
+ "industry_conclusion": "12/26自查：集邦現貨報告顯示DDR5現貨12月跌16%、DRAM賣壓擴大、NAND初步尋底，一般記憶體降溫與HBM 2027吃緊（三星市佔估40%）分開看。川普表態將簽晶片管制法案、中國警告必將反制，衝擊看執行細節；中美休戰延至2027/7/10。新增PCB卡：2026產值首破兆元、2027估1.57兆元。",
  "note": "人工整理、非即時。每則標證據等級與價格是否確認；摘要加來源，不轉貼全文。消息解讀，非投資建議。",
- "updated_at": "2026-12-26 09:16"
+ "updated_at": "2026-12-26 16:20"
 }
