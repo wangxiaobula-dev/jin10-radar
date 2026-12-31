@@ -21,10 +21,10 @@
       "why": "強勢族群相對強度選股與去槓桿紀律可參考；槓桿回吐幅度同比例放大，報酬率不可當可複製基準，不適合當買賣依據。",
       "indicator": "positive",
       "stats": {
-        "signals": 0,
-        "verified": 0,
+        "hit": 0,
         "pending": 0,
-        "hit_rate": null
+        "signals": 0,
+        "verified": 0
       },
       "history": [
         {
