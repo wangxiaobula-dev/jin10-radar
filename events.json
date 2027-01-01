@@ -1,28 +1,18 @@
 {
-  "generated_at": "2027-01-01 19:29",
+  "generated_at": "2027-01-01 22:46",
   "timezone": "Asia/Taipei",
-  "next_7d_high": 0,
+  "next_7d_high": 1,
   "top_event": {
-    "datetime": "2027-01-01 21:30",
-    "date": "2027-01-01",
-    "name": "美股休市・New Year's Day",
-    "category": "休市日",
-    "level": "中",
-    "impact": "美股休市無隔夜指引，台股次日走勢看亞股與台指期夜盤，量能通常較清淡。",
-    "source": "NYSE Holidays & Trading Hours 官方行事曆",
+    "datetime": "2027-01-08 21:30",
+    "date": "2027-01-08",
+    "name": "美國非農就業報告",
+    "category": "美國數據",
+    "level": "高",
+    "impact": "就業強弱牽動降息預期，美股與 SOX 波動放大，台股隔日跟著反應。",
+    "source": "美國勞工統計局 BLS 官方排程",
     "status": "已排程"
   },
   "events": [
-    {
-      "datetime": "2027-01-01 09:00",
-      "date": "2027-01-01",
-      "name": "台股休市・元旦",
-      "category": "休市日",
-      "level": "中",
-      "impact": "台股休市，美股照常開盤，留意長假期間隔夜國際消息累積、開盤一次反應。",
-      "source": "臺灣證券交易所 116 年市場開休市日期公告",
-      "status": "已排程"
-    },
     {
       "datetime": "2027-01-01 21:30",
       "date": "2027-01-01",
