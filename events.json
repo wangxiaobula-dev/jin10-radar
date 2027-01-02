@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02 08:36",
+  "generated_at": "2027-01-02 15:04",
   "timezone": "Asia/Taipei",
   "next_7d_high": 1,
   "top_event": {
@@ -13,16 +13,6 @@
     "status": "已排程"
   },
   "events": [
-    {
-      "datetime": "2027-01-01 21:30",
-      "date": "2027-01-01",
-      "name": "美股休市・New Year's Day",
-      "category": "休市日",
-      "level": "中",
-      "impact": "美股休市無隔夜指引，台股次日走勢看亞股與台指期夜盤，量能通常較清淡。",
-      "source": "NYSE Holidays & Trading Hours 官方行事曆",
-      "status": "已排程"
-    },
     {
       "datetime": "2027-01-06 09:00",
       "date": "2027-01-06",
